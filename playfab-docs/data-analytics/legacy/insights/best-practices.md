@@ -3,7 +3,7 @@ title: Insights Best Practices
 author: edigonzales
 description: PlayFab Insights best practices and FAQs
 ms.author: edigonzales
-ms.date: "11/24/2026"
+ms.date: "12/01/2026"
 ms.topic: article
 ms.service: azure-playfab
 keywords: playfab, insights
@@ -149,7 +149,7 @@ Summarize
 
 ### Will I lose data if my volume of events is higher than what is allowed by my performance level?
 
-- No, but you will be charged for overages. Overages are measured in the number of Insights Credits consumed. Insights Credit prices can be found on [PlayFab pricing](https://developer.microsoft.com/games/products/playfab/pricing/).
+- No, but PlayFab charges you for overages. PlayFab measures overages in the number of Insights Credits consumed. For Insights Credit prices, see [PlayFab pricing](https://developer.microsoft.com/games/products/playfab/pricing/).
 
 ### How do I decide by performance level?
 
