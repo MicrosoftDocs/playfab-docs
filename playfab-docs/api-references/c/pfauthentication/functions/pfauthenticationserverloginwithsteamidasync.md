@@ -10,6 +10,13 @@ ms.date: 11/19/2024
 
 # PFAuthenticationServerLoginWithSteamIdAsync  
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/api-references/c/pfauthentication/functions/pfauthenticationserverloginwithsteamidasync)
+
 Signs the user in using an Steam ID, returning a session identifier that can subsequently be used for API calls which require an authenticated user  
 
 ## Syntax  

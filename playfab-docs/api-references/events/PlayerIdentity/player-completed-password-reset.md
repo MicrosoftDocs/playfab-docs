@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # player_completed_password_reset
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/api-references/events/PlayerIdentity/player-completed-password-reset)
+
 This event is triggered when a player completes the password reset process by visiting the link URL that was sent to them and choosing a new password.
 
 ## Properties

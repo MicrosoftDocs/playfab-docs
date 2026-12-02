@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # title_initiated_player_password_reset
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/api-references/events/PlayerIdentity/title-initiated-player-password-reset)
+
 This event is triggered when a title initiates the account recovery process for a player.
 
 ## Properties

@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # character_inventory_item_added
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/api-references/events/Character/character-inventory-item-added)
+
 This event is triggered when an item is granted to a character.
 
 ## Properties

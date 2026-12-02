@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Global API method error codes
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/api-references/global-api-method-error-codes)
+
 This tutorial lists the global error codes that apply to every PlayFab API method. The following information can be used to decipher API errors.
 
 Each API error contains the following fields:
