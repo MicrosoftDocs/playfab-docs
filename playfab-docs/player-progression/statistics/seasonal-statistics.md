@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Seasonal statistics
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/player-progression/statistics/seasonal-statistics)
+
 In this tutorial, we explain the concept of versioning for statistics. There are multiple cases where we want to have 
 different versions of a given statistic. For example if a game has seasons, it's most likely going to reset the stats when
 the new season begins.

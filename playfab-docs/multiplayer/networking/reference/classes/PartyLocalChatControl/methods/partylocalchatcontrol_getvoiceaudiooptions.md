@@ -10,6 +10,13 @@ ms.date: 05/08/2023
 
 # PartyLocalChatControl::GetVoiceAudioOptions  
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/networking/reference/classes/PartyLocalChatControl/methods/partylocalchatcontrol_getvoiceaudiooptions)
+
 Provides the voice audio options associated with this chat control.  
 
 ## Syntax  

@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Accessing archived tournament results
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/community/leaderboards/tournaments-leaderboards/accessing-archived-tournament-results)
+
 This tutorial illustrates how you can access archived leaderboard states.
 
 Each leaderboard can be reset manually or automatically - meaning statistic values will be removed for all the players, leading to a *clear* state, and the leaderboard version will be implemented.

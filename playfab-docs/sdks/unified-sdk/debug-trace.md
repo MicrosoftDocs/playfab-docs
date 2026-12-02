@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Debug tracing in the PlayFab Unified SDK
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/sdks/unified-sdk/debug-trace)
+
 The PlayFab Unified SDK provides an extensible debug tracing system to help developers monitor internal API behavior, track errors, and integrate PlayFab logs into their game's logging infrastructure. Debug output can also be routed to the Visual Studio Output pane during development.
 
 ## Overview

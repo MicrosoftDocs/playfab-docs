@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Servers overview page
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/servers/build-server-overview)
+
 This article describes the servers page for a specific build for Multiplayer Servers in Game Manager. 
 
 To get to this page, you'll need to select a build from the builds overview page and then select the Servers tab at the top.

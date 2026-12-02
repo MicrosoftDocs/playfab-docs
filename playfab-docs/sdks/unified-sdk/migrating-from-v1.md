@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Migration Guide: PlayFab Standalone SDK (v1) to PlayFab Unified SDK (v2)
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/sdks/unified-sdk/migrating-from-v1)
+
 This guide helps you migrate from the older PlayFab v1 SDKs to the new PlayFab Unified SDK v2. The unified SDK consolidates previously separate SDKs (Core, Services, Party, Multiplayer) into a single, integrated solution with improved interoperability and simplified authentication.
 
 ## Overview of changes

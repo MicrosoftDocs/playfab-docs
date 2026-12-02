@@ -11,6 +11,13 @@ keywords: playfab, multiplayer, networking, chat
 
 # Improving voice audio quality with noise suppression
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/community/voice-communications/concepts-noise-suppression)
+
 PlayFab Party supports capturing and transmitting microphone audio between players to enable real-time voice chat. Background noise is often captured alongside this microphone audio and can degrade the quality of that player's voice as heard by other players. To improve the quality of player voice audio in noisy environments, you can configure PlayFab Party to dynamically suppress noise captured from player microphones.
 
 ## Prerequisites

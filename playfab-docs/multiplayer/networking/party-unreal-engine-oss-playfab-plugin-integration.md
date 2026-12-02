@@ -11,6 +11,13 @@ keywords: playfab, multiplayer, networking, unreal, unreal engine, unreal engine
 
 # Quickstart Guide: Integrating the PlayFab Online Subsystem with the PlayFab Unreal Engine Marketplace Plugin
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/networking/party-unreal-engine-oss-playfab-plugin-integration)
+
 This quickstart guide helps you integrate the [PlayFab SDK Unreal Engine (UE) Marketplace Plugin](../../sdks/unreal/index.md) into your existing PlayFab Online Subsystem (OSS) integrated project.
 
 The PlayFab SDK Plugin is used to perform PlayFab admin, client, and server operations such as player authentication, virtual item and currency management, and social feature creation. Used in conjunction with the PlayFab Online Subsystem, your project can access the full suite of PlayFab features for Unreal Engine projects.

@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Party samples
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/networking/party-samples)
+
 This topic lists all the PlayFab Party samples that are currently available. 
 
 If there's a specific sample that you'd like to have, let us know by writing a post on our [forums](https://community.playfab.com/index.html).

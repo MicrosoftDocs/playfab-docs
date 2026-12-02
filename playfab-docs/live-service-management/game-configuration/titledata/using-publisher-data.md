@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Using Publisher data
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/live-service-management/game-configuration/titledata/using-publisher-data)
+
 This tutorial describes how to create and use namespace-scoped data through the Publisher data APIs.
 
 Publisher data is static data that spans more than one title in a PlayFab namespace, such as when multiple games need to share common information. **Publisher** is the older API term for the namespace scope, and the Publisher ID identifies the namespace. A namespace is distinct from a studio, which is the administrative grouping for titles, users, permissions, and billing. For more information, see [PlayFab concepts](../../../get-started/concepts.md#studios-namespaces-and-titles).

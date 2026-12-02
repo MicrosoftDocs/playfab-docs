@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Create a basic statistic
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/player-progression/statistics/create-basic-statistics)
+
 In this tutorial, we show you how to create a basic statistic using our new Statistic Service. Let's start with an 
 example of a shooter game that wants to track whenever a player hits a long shot.
 

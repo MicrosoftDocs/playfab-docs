@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Prevent Interaction Effects with Exclusion Group
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/live-service-management/game-configuration/experiments/exclusion-groups)
+
 For related concurrent experiments, it's important for players to only see one of the experiments in order to prevent skewed results. This is where exclusion groups come into play. PlayFab exclusion groups allow you to create mutually exclusive experiments. 
 
 With an exclusion group, you limit the participating target audience (players) to participate in one experiment at a time. This ensures that the same users don't see overlapping experiments within an exclusion group. This means that the data collected for one experiment isn't affected by any other experiment, even if both the experiments are set up on the same game flow and targets the same set of players.

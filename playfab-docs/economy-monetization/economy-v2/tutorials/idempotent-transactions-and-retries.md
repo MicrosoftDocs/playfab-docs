@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Idempotent transactions and retry patterns
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/economy-monetization/economy-v2/tutorials/idempotent-transactions-and-retries)
+
 [!INCLUDE [notice](../../../includes/_economy-release.md)]
 
 Network failures, timeouts, and duplicate requests are inevitable in live games. Economy v2 provides **IdempotencyId** to prevent duplicate transactions. This feature ensures an operation is processed only once even if the same request is sent multiple times.

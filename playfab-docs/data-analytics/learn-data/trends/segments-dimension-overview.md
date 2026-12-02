@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Segments as a dimension
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/learn-data/trends/segments-dimension-overview)
+
 The Segments as a Dimension on the Trends Dashboard feature leverages on the already existing way of visualizing changes over time, but it now allows you to choose which segments to include as part of the dimension. 
 
 > [!NOTE]

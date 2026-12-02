@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Statistics with PlayStream and Telemetry 
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/player-progression/statistics/statistics-with-playstream-and-telemetry)
+
 The statistic updated PlayStream and telemetry event is a powerful tool that allows developers to automatically log and track player performance across various game metrics. By leveraging this event, you can capture real-time player achievements, progress milestones, and performance data that can be connected to Azure Functions, Microsoft Fabric, or EventHubs. This enables developers to build comprehensive player analytics, create dynamic reward systems, and develop data-driven insights that enhance player engagement and retention. 
 
 A great example of this is automatically tracking when a player reaches performance milestones like achieving a new high score, completing challenges, or improving their skill ratings. Each time a statistic is updated, the event captures both the new and previous values. This data can trigger automated responses such as granting rewards, unlocking new content, or sending personalized notifications. For analytics teams, this continuous stream of performance data provides invaluable insights into player behavior patterns, skill progression rates, and engagement metrics that can inform game balance decisions and content development strategies. 

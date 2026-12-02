@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Group leaderboards
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/community/leaderboards/group-leaderboards)
+
 In this tutorial, we're going to learn how to use group entities on a leaderboard. For understanding this concept,
 we're going to start with an example of an "RPG" game which focuses on terraforming planets. As a player you need to build and develop structures 
 on each planet, gather resources, create your own ships and also set up defenses because other players could attack you to steal your things.

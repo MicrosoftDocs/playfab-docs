@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Economy V2 targeted offers
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/economy-monetization/economy-v2/player-segmented-monetization/targeted-offers)
+
 As a game developer, monetization is a critical aspect of your business. Balancing player value, revenue, and retention is essential. Targeted offers provide a powerful solution: dynamic pricing that tailors prices or items to different player segments based on their characteristics and behaviors. For instance, you can offer discounts to new players, free items to lapsed ones, or premium currency bonuses to loyal users. This new feature simplifies targeted offer creation with the potential to enhance game revenue.
 
 ## Ways to create a targeted offer

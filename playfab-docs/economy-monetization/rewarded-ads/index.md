@@ -11,6 +11,14 @@ ms.localizationpriority: medium
 ---
 
 # Rewarded ads
+
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/economy-monetization/rewarded-ads/index)
+
 Rewarded video ads are a popular monetization strategy in free-to-play games. They offer players the option to watch a short video in exchange for in-game rewards, such as currency or special items. This approach not only generates revenue but also enhances player engagement.
 
 ## What is an ad placement?

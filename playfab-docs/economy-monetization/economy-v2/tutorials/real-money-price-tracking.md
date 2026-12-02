@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Real money price tracking
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/economy-monetization/economy-v2/tutorials/real-money-price-tracking)
+
 [!INCLUDE [notice](../../../includes/_economy-release.md)]
 
 When players purchase items through external marketplaces (Apple App Store, Google Play, Steam, Microsoft Store, Nintendo eShop, PlayStation Store), the transaction involves real-world money. By configuring `RealMoneyPriceDetails` on your catalog bundles, PlayFab records the revenue amount in the [marketplace_transaction_redeemed](../../../api-references/events/Inventory/marketplace-transaction-redeemed.md) event, enabling you to build revenue analytics and reporting.

@@ -12,6 +12,13 @@ ms.date: '11/24/2026'
 
 # Foundation Mode
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/get-started/foundation-benefits)
+
 Foundation Mode provides eligible XBOX games with a foundational set of PlayFab services at no additional cost. It includes services for player identity, live service management, multiplayer, community, player progression, and economy.
 
 Newly created PlayFab titles can access these benefits by linking a qualifying Partner Center product. Onboarding for existing titles is coming soon.

@@ -11,6 +11,13 @@ keywords: playfab, multiplayer, networking, unreal, unreal engine, unreal engine
 
 # Introduction to Cognitive Services
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/networking/party-unreal-engine-oss-cognitive-services-interface)
+
 The PlayFab Party Cognitive Services Interface includes functions that allow for the configuration and use of the accessibility features provided by PlayFab Party.
 
 These features include:

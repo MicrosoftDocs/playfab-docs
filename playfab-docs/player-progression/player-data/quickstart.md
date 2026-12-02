@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Quickstart: Set and get player data
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/player-progression/player-data/quickstart)
+
 > [!NOTE]
 > In the PlayFab APIs, the function names utilize the term **UserData**. In the **Game Manager**, this concept is described as **Player Data**. They're identical, and interchangeable.
 

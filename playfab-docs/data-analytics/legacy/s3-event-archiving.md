@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # S3 event archiving
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/legacy/s3-event-archiving)
+
 > [!NOTE] 
 > We recommend using [Azure Data Explorer (ADX) Connections](../export-data/data-connection-adx.md) to manage your performance and cost. 
 

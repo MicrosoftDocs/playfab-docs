@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Wrapper sample
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/servers/wrapper-sample)
+
 The Wrapper sample, also known as wrappingGsdk, wraps an existing game so it can be used in the deployment of builds for game servers that use **Windows OS** and **Linux OS**.
 
 Using the wrapper application, you would also be able to use your game server build on PlayFab Multiplayer Servers.

@@ -11,6 +11,13 @@ keywords: playfab, multiplayer, networking, lobby, matchmaking, retry, retry beh
 
 # Lobby and Matchmaking C++ SDK Network Retry Behavior
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/)
+
 This page describes's the SDK's policy for automatically retrying certain failable network operations. It covers the default behavior, the scenarios which internally trigger retries, and the relationship between internal retries and external failure error handling.
 
 - [SDK retry behavior](#sdk-retry-behavior)

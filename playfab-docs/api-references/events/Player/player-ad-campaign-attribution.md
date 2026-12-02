@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # player_ad_campaign_attribution
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/api-references/events/Player/player-ad-campaign-attribution)
+
 This event is triggered by an attribution tracking Add-on when a player is matched to a paid acquisition campaign.
 
 ## Properties

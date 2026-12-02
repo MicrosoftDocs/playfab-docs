@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Connect directly to debug game servers
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/servers/directly-debugging-game-servers)
+
 For troubleshooting of PlayFab Multiplayer Servers, you should first start with [LocalMultiplayerAgent](https://github.com/PlayFab/LocalMultiplayerAgent), however there are situations where you may need to connect directly. For example:
 
 * **Environment differences:** Sometimes, the behavior of the game server might differ between the local environment and the live service. 

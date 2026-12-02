@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Using the profile for advanced leaderboards
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/community/leaderboards/tournaments-leaderboards/using-the-profile-for-advanced-leaderboards)
+
 With PlayFab, you usually construct leaderboards using the following API methods:
 
 - [**GetFriendLeaderboard**](xref:titleid.playfabapi.com.client.playerdatamanagement.getfriendleaderboard)

@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Dynamic Standby
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/servers/dynamic-standby)
+
 Dynamic Standby is an auto scaling enhancement that monitors standby server threshold levels and dynamically activates increased provisioning of game servers to meet demand at scale.
 
 Dynamic Scaling enables you to follow the demand curve for your player traffic, reducing the need to manually provision multiplayer server capacity in advance.  For example, you can set thresholds to multiply standby servers by amounts when standby servers deplete to percentage of “standby available”.

@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Account linking quickstart
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/identity/player-identity/login/quickstart)
+
 This Account linking quickstart demonstrates how to bind an account to multiple devices and login mechanisms.
 
  A single PlayFab account can be accessed by many devices and login credentials. As we discuss in our tutorial [Login basics and Best Practices](login-basics-best-practices.md), there are two forms of user authentication:

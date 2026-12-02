@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Entity API restructure upgrade tutorial
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/live-service-management/game-configuration/entities/entity-api-restructure-upgrade-tutorial)
+
 ## Introduction
 
 We have restructured the APIs that were lumped under the Entity API group into coherent logical groups that make their consumption easier, both via the [documentation site](../../../api-references/index.md), and the PlayFab SDKs.

@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Entities migration information
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/live-service-management/game-configuration/entities/migration-information)
+
 The entity API introduces new access patterns that are designed to alleviate the pain points of the current account and data systems.
 
 The information presented here's useful if you have previously used the following methods to implement data management for your Title, Player, or Character information.

@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Billing Summary + Base Rate
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/pricing/billingdetails)
+
 Admin or billing permissions are required to view the **Billing Summary** page.
 
 The billing details page provides a daily snapshot of your month-to-date estimate charges. Use the information on this page to estimate what your bill looks like at the end of the month and view past months to understand trends and comparisons. The billing details page helps you determine what the biggest consumers of your metered resources are and gives you information that you can use to reduce your charges in subsequent months.

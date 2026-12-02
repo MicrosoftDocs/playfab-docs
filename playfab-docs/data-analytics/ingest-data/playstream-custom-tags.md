@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Using Custom Tags with PlayStream Events
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/ingest-data/playstream-custom-tags)
+
 Custom Tags are a collection of key-value-pairs that studios can optionally include with every API request. They are useful to  enrich the standard PlayStream events with more studio specific metadata (e.g. build number, external trace identifiers, etc.). 
 
 Custom Tags extend the ways in which you can use PlayStream events. The basic PlayStream schema is fixed and lacks extensibility but allowed us to build common metrics and analytics. The fixed nature of the schema limited game studios' ability to customize their data in an efficient and economic manner, as well as their ability to collect specific data points. Custom Tags provide a way to extend the schema to allow greater flexibility and functionality.

@@ -12,6 +12,13 @@ ms.date: '11/19/2026'
 
 # Evaluation Mode
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/pricing/evaluation-mode)
+
 Evaluation Mode is a limited, no-charge title state for exploring PlayFab services, with a lifetime limit of 1,000 unique player accounts per title. New PlayFab titles begin in this state.
 
 Use Evaluation Mode when you want to explore a PlayFab service and determine whether it meets your needs. When you're ready to move beyond exploration, transition out of Evaluation Mode to use production-scale capacity and features beyond Evaluation Mode limits.

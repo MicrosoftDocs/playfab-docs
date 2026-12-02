@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Managing a build alias and allocating to it
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/servers/allocating-with-build-alias)
+
 A build alias is a management layer on top of builds, which allows calls to `RequestMultiplayerServer` to be distributed over multiple builds in a controlled fashion. This can improve the simplicity and reliability of build to build upgrades and several other scenarios listed below. Aliases achieve this by specifying a list of build ids along with the weight of each one. A build's weight sets how likely that build is to be tried first for each allocation request. For example, if Build 1 has a weight of 8 and Build 2 has a weight of 2, Build 1 is tried first for about 80% of requests, so it serves about 80% of them while it has StandingBy servers. If Build 1 runs out of StandingBy servers in a region, those requests go to Build 2 instead, so Build 2 can serve more than 20% of the requests in that region. The regions in each request come first, though, and the weights only decide which build serves a request within a region. For details, see [Fallback to other builds and regions](#fallback-to-other-builds-and-regions).
 
 ### Safe deployment that is backwards compatible

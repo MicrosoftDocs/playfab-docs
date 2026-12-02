@@ -10,6 +10,13 @@ ms.date: 11/19/2024
 
 # PFAccountManagementClientGetPlayFabIDsFromKongregateIDsAsync  
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/api-references/c/pfaccountmanagement/functions/pfaccountmanagementclientgetplayfabidsfromkongregateidsasync)
+
 Retrieves the unique PlayFab identifiers for the given set of Kongregate identifiers. The Kongregate identifiers are the IDs for the user accounts, available as 'user_id' from the Kongregate API methods(ex: http://developers.kongregate.com/docs/client/getUserId).  
 
 ## Syntax  

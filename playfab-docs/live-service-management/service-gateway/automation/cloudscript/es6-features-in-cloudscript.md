@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # ES6 features in CloudScript
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/live-service-management/service-gateway/automation/cloudscript/es6-features-in-cloudscript)
+
 The CloudScript runtime environment supports most of the modern ECMAScript 6 features. While a majority of these features are syntactical tricks, you can use them to improve and clean your CloudScript code.
 
 A complete overview of ES6 features is available in this [Cheat Sheet](https://devhints.io/es6).

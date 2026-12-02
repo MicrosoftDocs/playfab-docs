@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Economy v2 overview
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/economy-monetization/economy-v2/overview)
+
 [!INCLUDE [notice](../../includes/_economy-release.md)]
 
 Economy v2 is a major change from the existing PlayFab Monetization suite of features. The goal of the change is to support titles with hundreds of millions of active players, large progression systems, and giant inventories. The architecture is rebuilt on the modern Azure Stack from the ground up. It targets developers' needs related to the following features.

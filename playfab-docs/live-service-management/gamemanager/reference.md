@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Game Manager reference
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/live-service-management/gamemanager/reference)
+
 This reference familiarizes you with the high-level aspects of the Game Manager. For more detailed information, select your specific article of interest in the PlayFab documentation that follows.
 
 To get the most value from this article, you should create your PlayFab account, logged in, and viewed the Game Manager for your title, even if it's an empty title for now.

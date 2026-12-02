@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Deploy builds using Game Manager
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/servers/deploy-using-game-manager)
+
 This article lists the general steps to deploy/create builds for VMs using Game Manager.
 
 If this is your first time deploying a build, we recommend deploying a build using the [Windows Runner C# sample](windows-runner-sample.md) or [Wrapper sample](wrapper-sample.md). Both will come with all the assets you need to actually deploy servers.

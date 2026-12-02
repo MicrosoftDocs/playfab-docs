@@ -12,6 +12,13 @@ ms.date: '11/19/2026'
 
 # Title states and transitions
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/pricing/title-launches)
+
 New PlayFab titles begin in **Evaluation Mode**, a limited, no-charge title state for exploring PlayFab services. The legacy **Launch** step isn't part of the new-title experience.
 
 This article explains the access options available to new titles, how to move beyond Evaluation Mode, and transition considerations for existing Development Mode titles.

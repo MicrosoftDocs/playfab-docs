@@ -10,6 +10,13 @@ ms.date: "11/13/2026"
 
 # PartyXblChatUser::GetCustomContext  
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/networking/xblreference/classes/PartyXblChatUser/methods/partyxblchatuser_getcustomcontext)
+
 Retrieves the app's private, custom pointer-sized context value previously associated with this local chat user object.  
 
 ## Syntax  

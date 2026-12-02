@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Fix for using LoginWithGoogleAccount on Play Games Plugin for Unity v0.11.x
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/identity/player-identity/platform-specific-authentication/google-play-games-sign-in-migration-fallback)
+
 This article describes a workaround when you're getting errors back when using **LoginWithGoogleAccount** API after upgrading to a version of the Play Games Plugin for Unity.
 
 The error occurs when existing players didn't [migrate to use LoginWithGooglePlayGamesServices](google-play-games-sign-in-migration-details.md#migration-steps) after you've upgraded [Play Games Plugin for Unity](https://github.com/playgameservices/play-games-plugin-for-unity) to a version greater or equal than v0.11.x. The reason is because Google removed the possibility of adding extra scopes on plugin versions greater or equal than 0.11.x.

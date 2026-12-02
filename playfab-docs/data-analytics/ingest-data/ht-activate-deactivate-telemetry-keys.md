@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # How to activate or deactivate Telemetry Keys in Game Manager
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/ingest-data/ht-activate-deactivate-telemetry-keys)
+
 - Sign in to [Game Manager](https://developer.playfab.com).
 - Go to **My Studios and Titles** page and select your game title to display the dashboard.
 - Select **Data** from the menu on the left.

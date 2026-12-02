@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Segment configuration
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/live-service-management/game-configuration/segmentation/segmentation-configuration)
+
 The **Segment configuration** page, accessed from the **Players** tab in **Game Manager**, allows you to configure a new or existing segment by adjusting the name, defining filters, and assigning tasks.
 
 Each segment allows you to define useful or interesting groups of players, and perform exclusive actions on that group.

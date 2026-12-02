@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Connecting clients to game servers
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/servers/connecting-clients-to-game-servers)
+
 PlayFab game servers are containerized applications. When game servers are deployed to Azure, their networking environment is virtualized, and the game server will not have direct access to its Internet accessible IP addresses.
 
 Instead, game servers using `GetAdaptersInfo` (Windows) or `GetIfAddrs` (Linux) will observe a single network adapter with non-unique IP addresses that have been configured through Network Address Translation (NAT44).

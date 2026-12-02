@@ -11,6 +11,13 @@ keywords: playfab, multiplayer, networking, unity, middleware
 
 # Party Unity plugin overview
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/networking/party-unity-overview)
+
 The PlayFab Party Unity SDK plugin is a Unity C# wrapper on top of a native Party C++ library created for the convenience of Unity game developers.
 
 It enables you to make use of Party and Party Cognitive Services in your Unity game, including:

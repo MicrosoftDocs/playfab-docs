@@ -1,7 +1,8 @@
 ### YamlMime:Landing
 
 title: PlayFab Live service management documentation
-summary: Manage and optimize your game effectively with game configuration and title data, player segmentation for targeted configuration and AB testing, and title-wide communication tools. # < 160 chars
+# xbox-archive-banner: summary and first card/item added by the docs.xbox.com archive notice
+summary: XBOX Docs are now on docs.xbox.com! This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates. Manage and optimize your game effectively with game configuration and title data, player segmentation for targeted configuration and AB testing, and title-wide communication tools. # < 160 chars
 
 metadata:
   title: PlayFab Live service management documentation
@@ -15,6 +16,12 @@ metadata:
 # linkListType: architecture | concept | deploy | download | get-started | how-to-guide | learn | overview | quickstart | reference | sample | tutorial | video | whats-new
 
 landingContent:
+  - title: XBOX Docs are now on docs.xbox.com!
+    linkLists:
+      - linkListType: overview
+        links:
+          - text: Visit the latest docs on docs.xbox.com
+            url: https://docs.xbox.com/
 # Cards and links should be based on top customer tasks or top subjects
 # Start card title with a verb
   # Card (optional)

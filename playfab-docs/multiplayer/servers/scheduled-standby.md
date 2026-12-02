@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Scheduled Standby
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/servers/scheduled-standby)
+
 Scheduled Standby is an auto scaling enhancement that adjusts standby server levels at a single or recurring scheduled date & time.  Scheduled standby enables server scaling based on a schedule.  It allows you to scale your game server ahead of predicted load changes.  For example, every weekend, traffic to your game server increases on Friday 2 PM PST and starts to decrease by Sunday 11 PM PST.  You can plan your scaling activities based on the known player demand patterns of your game.
 
 ## How it works

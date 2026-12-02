@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Economy V2 TurboLoading
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/economy-monetization/economy-v2/inventory/turboloading)
+
 With TurboLoading, you can load your entire inventory with a single request to the `GetInventoryItems` API. This improves your startup latency and performance, as you don't have to make multiple calls to load all the items from your inventory collection. For billing purposes, every 250 items is treated as a single page, so your costs should not change.
 
 ## How does TurboLoading work?

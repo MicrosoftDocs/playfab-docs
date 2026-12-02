@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Moderating your user generated content
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/economy-monetization/economy-v2/ugc/moderation)
+
 This guide will go through the API calls that can be used to create moderation flows for the content in your game.
 
 ## Report an item

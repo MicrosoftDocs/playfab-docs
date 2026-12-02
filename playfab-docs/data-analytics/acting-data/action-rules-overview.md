@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Actions and rules
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/acting-data/action-rules-overview)
+
 Use PlayStream Rules to react to PlayStream events in real time. A Rule consists of:
 
 - Only one Trigger

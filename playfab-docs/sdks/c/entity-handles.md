@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Entity Handles
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/sdks/c/entity-handles)
+
 A __PFEntityHandle__ is your primary credential for making PlayFab service calls. It represents an authenticated entity—either a player (title_player_account) or a title—and holds the entity token the SDK needs to authorize requests. Every login or authentication call returns a __PFEntityHandle__, and every service call requires one.
 
 ## Getting an entity handle

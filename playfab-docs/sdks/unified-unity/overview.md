@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # PlayFab for Unity (v2 Unified)
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/sdks/unified-unity/overview)
+
 PlayFab for Unity (v2 Unified) is the next-generation Unity integration built on top of the [PlayFab Unified SDK](../unified-sdk/overview.md). It's distributed as a single Unity Package Manager (UPM) package.
 
 This package replaces the three separate v1 Unity packages: the [PlayFab Unity SDK](../unity3d/index.md) (Services REST wrappers), the [v1 PlayFab Multiplayer for Unity plugin](../../multiplayer/lobby/lobby-matchmaking-sdks/multiplayer-unity-overview.md), and the [v1 PlayFab Party for Unity plugin](../../multiplayer/networking/party-unity-overview.md).

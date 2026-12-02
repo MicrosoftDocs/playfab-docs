@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Build definition and configuration
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/servers/build-definition)
+
 This article describes the parameters you need to specify when deploying/creating a Virtual Machine (VM)/game server build.
 
 A build is created by specifying its *build definition* and *build configuration*. 

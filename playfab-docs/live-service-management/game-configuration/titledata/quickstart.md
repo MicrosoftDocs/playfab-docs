@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Title Data quickstart
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/live-service-management/game-configuration/titledata/quickstart)
+
 Title data is the set of plain text key-value pairs, used for storing and managing the game's configuration data remotely on the server. It keeps the title wide configuration variables accessible and organized which can be retrieved on the client-side.
 
 This QuickStart describes how to programmatically create and use title data.

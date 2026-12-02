@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Push Notifications
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/live-service-management/game-configuration/title-communications/push-notifications/index)
+
 Push notifications give games a channel to send immediate customized messages to a player’s device - even when the player is not currently running the game.
 
 Notifications might be used to indicate that a user has received a message, that some update is available in game, or that the user needs to take some action. When used properly, they can be a very effective tool for improving your game’s retention by drawing players back into your game at key moments before churn.

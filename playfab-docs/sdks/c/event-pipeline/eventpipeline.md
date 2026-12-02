@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # PlayFab Services SDK - Event Pipeline
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/sdks/c/event-pipeline/eventpipeline)
+
 The Event Pipeline is a feature that is part of the PlayFab Services SDK and the main purpose is to allow game developers to send events to be stored in PlayFab Insights. It allows the developer to specify batch size, send frequency and other aspects of a proper telemetry solution.
 
 It helps to ease that burden on the game developer and handle all those aspects on their behalf. There's support for configurable event pipelines. A title can contain one or more of these pipelines and each can be configured with its own properties.

@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Seasonal leaderboards
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/community/leaderboards/seasonal-leaderboards)
+
 In this tutorial, we explain the concept of versioning for leaderboards. There are multiple cases where we want to have 
 different versions of a given leaderboard. For example, in a game with a monthly tournament mode, the structure of the leaderboard 
 remains the same, but the players most likely change, especially in a highly competitive game.

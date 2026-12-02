@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Running an HTTP server for testing
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/identity/player-identity/platform-specific-authentication/running-an-http-server-for-testing)
+
 In some scenarios, you may need to run a local HTTP server for test purposes. For example, if you're following our tutorials for setting up PlayFab authentication using [Facebook and HTML5](facebook-html5.md), [Google and HTML5](google-html5.md), or [Twitch and HTML5](twitch-html5.md), and you don't have a remote server with a domain, you may find this tutorial useful.
 
 ## Prerequisites

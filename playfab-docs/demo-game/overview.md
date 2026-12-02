@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Demo game: Winter Starfall
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/demo-game/overview)
+
 Winter Starfall is a game developed by PlayFab to showcase our different features and provide a way to explore how they're implemented in a live game.
 
 The game is available to play at [WinterStarfall.com](https://winterstarfall.com/). If you already have a PlayFab developer account, you can also access it through the developer portal on the My Studios and Titles page.

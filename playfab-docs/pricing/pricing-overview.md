@@ -11,6 +11,13 @@ ms.localizationpriority: medium
 ---
 # PlayFab pricing overview
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/pricing/pricing-overview)
+
 **Want to learn more about PlayFab pricing?** The following articles can help you understand PlayFab's pricing model, how to view your estimated bill, and how to manage account upgrades and titles launches through Game Manager. View the most up-to-date offers and prices at [PlayFab pricing](https://developer.microsoft.com/games/products/playfab/pricing/).
 
 1. **[Billing Summary](billingDetails.md):** View past and present estimated costs.

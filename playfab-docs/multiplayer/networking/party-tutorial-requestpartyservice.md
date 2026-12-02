@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Request parties from your own services
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/networking/party-tutorial-requestpartyservice)
+
 This tutorial describes the steps to request parties from your own services rather than strictly from the client using the ***RequestPartyService API***, giving you more flexibility and control over how you integrate PlayFab Party into your game through a HTTP call. 
 
 * It allows you to use your own authentication and authorization mechanisms, or customize the user interface and user experience of party creation and joining.

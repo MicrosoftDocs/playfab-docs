@@ -10,6 +10,13 @@ ms.date: 03/11/2022
 
 # PartyLocalChatControl::SetAudioOutput  
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/networking/reference/classes/PartyLocalChatControl/methods/partylocalchatcontrol_setaudiooutput)
+
 Configures the preferred speakers or headset device that the chat control will use for audio output.  
 
 ## Syntax  

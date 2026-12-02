@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Player login
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/identity/player-identity/login/index)
+
 The first step in adding PlayFab to any game is to log in the player. Logging in the player returns a security token that is required for all other API calls.
 
 PlayFab provides a breadth of login providers to enable both anonymous and recoverable login mechanisms.

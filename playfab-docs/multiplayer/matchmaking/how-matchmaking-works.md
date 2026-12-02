@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # How matchmaking works
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/matchmaking/how-matchmaking-works)
+
 This article describes how PlayFab Matchmaking evaluates tickets, applies rules, and forms matches. Understanding the matching process helps you design queue configurations that produce high-quality matches efficiently.
 
 ## Match formation overview

@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Economy V2 Actions
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/economy-monetization/economy-v2/player-segmented-monetization/segment-actions)
+
 Actions on player segments are crucial for empowering game developers to tailor their monetization strategies and player experiences with precision. By segmenting players based on various criteria such as location, virtual currency balance, or last logged in, developers can target specific player groups with personalized offers, promotions, and incentives. This capability allows for more effective monetization strategies, as it can deliver the right content to the right players at the right time, ultimately enhancing player engagement and driving revenue growth. Whether it's granting special rewards to loyal players, running targeted promotions for new users, or removing themed items from a players' inventory after a sale or season ends, actions on player segments provide the flexibility and control needed to optimize monetization and create compelling gaming experiences. 
 
 There are 3 Action types available to use within Economy V2:

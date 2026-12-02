@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # What is Player Progression in PlayFab?
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/player-progression/player-progression-overview)
+
 Our player progression products focus on providing a seamless and unified gaming experience that respects and
 maintains a player's investment in their gaming achievements across different platforms. This behavior ensures that their progress isn't constrained to any device or platform.
 

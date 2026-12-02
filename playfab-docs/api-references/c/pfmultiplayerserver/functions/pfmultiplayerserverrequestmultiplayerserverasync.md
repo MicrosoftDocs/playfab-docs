@@ -10,6 +10,13 @@ ms.date: 11/19/2024
 
 # PFMultiplayerServerRequestMultiplayerServerAsync  
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/api-references/c/pfmultiplayerserver/functions/pfmultiplayerserverrequestmultiplayerserverasync)
+
 Request a multiplayer server session. Accepts tokens for title and if game client access is enabled, allows game client to request a server with player entity token.  
 
 ## Syntax  

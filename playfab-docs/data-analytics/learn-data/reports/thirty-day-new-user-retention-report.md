@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Thirty Day New User Retention report
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/learn-data/reports/thirty-day-new-user-retention-report)
+
 The Thirty Day New User Retention report tracks the percentage of new user cohorts who return to the game on subsequent days.
 
 A Cohort of players is defined by grouping newly registered players on a given day (**Day 0**) and their retention is tracked over a 30-day period.

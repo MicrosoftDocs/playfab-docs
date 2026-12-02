@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Metrics and terminology
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/learn-data/reports/metrics-and-terminology)
+
 ## What are metrics?
 
 When raw data is combined to produce a meaningful measure, we refer to the result as a *metric*. Certain metrics have become standard across the game industry, because they've proven valuable at informing the team and guiding the decision-making process.

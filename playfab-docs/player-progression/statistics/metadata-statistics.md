@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Add contextual data to statistics
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/player-progression/statistics/metadata-statistics)
+
 In this tutorial, we're going to explain how to add contextual information whenever a statistic is updated. There are cases in which just 
 saving the statistics is'nt enough. The game studio could add some details about how a player performed a specific action, 
 or there could be a feature within the game that relates to the statistic.

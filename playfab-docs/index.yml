@@ -2,7 +2,8 @@
 
 # root section (required)
 title: PlayFab documentation
-summary: Learn how to build and manage engaging games using Microsoft PlayFab services.
+# xbox-archive-banner: summary and first card/item added by the docs.xbox.com archive notice
+summary: XBOX Docs are now on docs.xbox.com! This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates. Learn how to build and manage engaging games using Microsoft PlayFab services.
 # brand: PlayFab
 
 metadata:
@@ -20,6 +21,9 @@ metadata:
 highlightedContent:
 # itemType: architecture | concept | deploy | download | get-started | how-to-guide | learn | overview | quickstart | reference | sample | tutorial | video | whats-new
   items:
+    - title: Visit the latest docs on docs.xbox.com
+      itemType: overview
+      url: https://docs.xbox.com/
     - title: What is PlayFab?
       itemType: concept
       url: get-started/what-is-playfab.md

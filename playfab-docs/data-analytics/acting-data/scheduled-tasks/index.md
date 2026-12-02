@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Scheduled tasks
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/acting-data/scheduled-tasks/index)
+
 Scheduled tasks are a way to automate common game operation routines. Some examples are:
 
 - Updating [Title Data](../../../live-service-management/game-configuration/titledata/index.md) to reflect changes for a current event.

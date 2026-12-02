@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Enable PlayFab Multiplayer Server feature
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/servers/enable-playfab-multiplayer-servers)
+
 PlayFab Multiplayer Server isn't automatically enabled when you sign up for a PlayFab account. In order to use and view the servers, you need to enable the feature from Game Manager or use API/PowerShell.
 
 You have to enable the feature using Game Manager if you don't yet have a payment method on the account.

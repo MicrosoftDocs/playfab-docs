@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Game Saves error handling FAQ
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/player-progression/game-saves/error-handling-faq)
+
 This article answers common questions about how Game Saves reports failures: which errors are **transient** (worth retrying), which mean **you passed something wrong** (fix the call), and when the system enters **offline mode** instead of returning an error.
 
 Game Saves runs in one of two ways depending on the platform, and error handling differs slightly between them:

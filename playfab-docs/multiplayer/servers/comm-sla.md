@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # PlayFab incident response procedures
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/servers/comm-sla)
+
 PlayFab is committed to the reliable operation of our services 24/7. However, incidents do occur, and the PlayFab service has extensive monitoring and alerting in place to create service incidents that are managed by our engineering team. This page describes the process by which those issues are handled, how you can raise similar incidents to our attention, and how PlayFab communicates our status during incident mitigation.
 
 ## Alerting PlayFab

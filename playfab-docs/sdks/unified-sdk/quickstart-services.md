@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Quickstart (Windows) - Calling PlayFab Services
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/sdks/unified-sdk/quickstart-services)
+
 This guide shows you how to make PlayFab service API calls using the unified SDK. You'll learn how to call various PlayFab services to manage player data, retrieve files, and interact with other PlayFab features.
 
 ## Prerequisites

@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Doing more with statistics
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/player-progression/statistics/doing-more-statistics)
+
 In this tutorial, we're going to cover more advanced features that the service has to offer, such as creating multi-column
 statistics and multiple ways to query for statistics. With these features, we aim to push
 the limits of what a statistics service should be capable of doing.

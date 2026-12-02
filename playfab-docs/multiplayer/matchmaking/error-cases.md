@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Handling common error cases
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/matchmaking/error-cases)
+
 PlayFab matchmaking provides a simple interface for entering and leaving matchmaking. Despite this, there are still multiple points where things *may not* go according to plan. Some of the more common error cases are shown below, along with the ways a title should handle them.
 
 This page assumes you're familiar with the general flow of PlayFab matchmaking. For more information, see our [Matchmaking quickstart](quickstart.md) on the

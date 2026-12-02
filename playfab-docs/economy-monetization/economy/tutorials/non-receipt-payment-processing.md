@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Non-receipt payment processing (Legacy Economy)
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/economy-monetization/economy/tutorials/non-receipt-payment-processing)
+
 [!INCLUDE [notice](../../../includes/_economy-deprecation.md)]
 
 In addition to receipt validation for various platforms, PlayFab provides a mechanism for enabling purchases via payment providers that don’t use a receipt or entitlement-based systems. This inlcudes providers such as Facebook, PayPal, Xsolla, and Steam.

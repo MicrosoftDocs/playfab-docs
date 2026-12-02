@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # HTTP response status codes
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/api-references/http-response-status-codes)
+
 This article lists global HTTP response status codes and what they mean. It also includes extra description that generally applies to all PlayFab APIs. 
 
 Use this page as a reference guide to troubleshoot issues related to HTTP web requests. For specific descriptions that relate to a particular API, you have to go to the documentation page for that API.

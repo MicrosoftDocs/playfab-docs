@@ -11,6 +11,13 @@ keywords: playfab, multiplayer, networking, lobby, matchmaking, async, state cha
 
 # Asynchronous operations and notifications
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/lobby/lobby-and-matchmaking-client-sdk-async)
+
 For operations that may be slow or computationally expensive, the PlayFab Lobby and Matchmaking SDK exposes asynchronous
 APIs. Asynchronous APIs give you the ability to start expensive or slow operations from your main threads and poll
 for the completion of those operations on a thread of your choice. This same polling mechanism is also used to deliver

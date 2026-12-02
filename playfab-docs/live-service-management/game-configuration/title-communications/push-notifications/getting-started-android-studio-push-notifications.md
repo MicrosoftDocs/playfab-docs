@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Getting Started with Android Studio and push notifications
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/live-service-management/game-configuration/title-communications/push-notifications/getting-started-android-studio-push-notifications)
+
 ## Overview
 
 This tutorial has been designed to help you get up and running with Android PlayFab integration with push notifications.

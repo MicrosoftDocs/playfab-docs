@@ -11,6 +11,13 @@ keywords: playfab, party, multiplayer, networking, async, state change, notifica
 
 # Asynchronous PlayFab Party operations and notifications
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/)
+
 For operations that may be slow or computationally expensive, PlayFab Party exposes asynchronous APIs. Asynchronous APIs 
 give titles the ability to start expensive or slow operations from their main threads and poll for the completion of those
 operations on a thread of their choice. This same polling mechanism is also used to deliver asynchronous notifications

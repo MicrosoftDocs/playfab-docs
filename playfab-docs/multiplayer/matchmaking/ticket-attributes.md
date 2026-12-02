@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Specifying attributes with your tickets
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/matchmaking/ticket-attributes)
+
 Rules determine which tickets are matched, based on the attributes specified by players. These attributes can be specified in two ways, either:
 
 1. Within the create ticket request

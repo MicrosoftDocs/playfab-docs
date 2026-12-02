@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Multiplayer Servers
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/servers/index)
+
 PlayFab Multiplayer Servers (MPS) is a server hosting service optimized for games. It enables you to dynamically scale custom game servers according to demand. 
 
 Our servers are built on Azure Compute so it is a global distributed cloud service that offers a broad range of compute capacity.

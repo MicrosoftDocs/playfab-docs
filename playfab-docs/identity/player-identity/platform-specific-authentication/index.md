@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Platform-Specific Authentication
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/identity/player-identity/platform-specific-authentication/index)
+
 PlayFab supports a wide variety of authentication providers. This allows your title to support different authentication methods and give your players options.
 
 What this means is that your players can choose how they prefer to verify their identity and sign in using a method that's most natural to them.

@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Matchmaking Queue Usage
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/matchmaking/usage)
+
 PlayFab matchmaking provides charts that help developers understand their
 customer's matchmaking usage patterns.  The Matchmaking Usage view can be
 accessed within the GameManager portal under the Muliplayer->Matchmaking tab.

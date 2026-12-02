@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Migrating from Google Sign-in to Google Play Games Sign-in in Unity
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/identity/player-identity/platform-specific-authentication/google-play-games-sign-in-migration)
+
 ## When Migration Might Be Needed
 
 If you were previously using the PlayFab LoginWithGoogleAccount API in your Unity game on Android, you might have noticed that you can no longer acquire the ServerAuthCode needed by this API with recent versions (>= 0.11.x) of [Play Games Plugin for Unity](https://github.com/playgameservices/play-games-plugin-for-unity).

@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Archiving and retrieving multiplayer server logs
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/servers/archiving-and-retrieving-multiplayer-server-logs)
+
 In several scenarios, you may want to keep logs or other arbitrary file content from your game servers for later analysis. 
 
 There are two ways you can gather your logs either through the Game Server SDK or Game Manager. The SDK provides an API that allows you to write to a log file or access a logging directory.

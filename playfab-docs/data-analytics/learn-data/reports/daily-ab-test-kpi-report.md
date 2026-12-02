@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Daily A/B test KPI report
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/learn-data/reports/daily-ab-test-kpi-report)
+
 The Daily A/B test Key Performance Indicators (KPI) report shows the outcome of an A/B test, broken down by A and B buckets.
 
 ![Daily A/B Test KPI Report Table](media/tutorials/daily-ab-test-kpi-report-table.png)

@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Data Explorer
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/learn-data/data-explorer/index)
+
 ## Overview
 
 Data Explorer is the primary window into event data collected by your title and services. The data is stored in PlayFab Insights, an in-development offering designed to provide a complete back-end solution for data and analytics. For more information on the PlayFab Insights vision and strategy, see our [webinar](https://www.youtube.com/channel/UCaCZHrQg_-qPrYIVsTFuUHg). 

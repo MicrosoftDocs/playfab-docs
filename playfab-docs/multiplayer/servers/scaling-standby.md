@@ -11,6 +11,14 @@ ms.localizationpriority: medium
 ---
 
 # Scaling Standby
+
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/servers/scaling-standby)
+
  PlayFab’s scaling capabilities enable developers to adjust game server hosting capacity to meet actual player demand. These controls help developers efficiently keep game server hosting costs low while maintaining enough capacity to quickly add new players to join multiplayer games with minimal to no waiting.
 
 Scaling game servers is something developers think about after their game is successfully deployed and operating.  The controls demonstrated in this section helps developers define the elasticity of resource scaling while 

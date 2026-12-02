@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Manage secrets
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/servers/manage-secrets)
+
 With this new feature, game developers can securely upload, list, update, and use secrets like instrumentation keys and secret keys on game servers.
 
 ## How to use the secret management feature

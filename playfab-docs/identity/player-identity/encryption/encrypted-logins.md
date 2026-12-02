@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Encrypted logins
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/identity/player-identity/encryption/encrypted-logins)
+
 PlayFab allows you to reinforce application security by protecting certain client API calls with custom encryption. This tutorial shows you how to enable encryption for your client.
 
 The method we will be using allows you to protect *any* login API call. Since the process is *always* similar, we only show how to protect *one* particular method, `LoginWithCustomID`.

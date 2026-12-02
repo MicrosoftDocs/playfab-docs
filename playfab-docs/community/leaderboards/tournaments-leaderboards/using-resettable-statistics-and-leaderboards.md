@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Using resettable statistics and leaderboards
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/community/leaderboards/tournaments-leaderboards/using-resettable-statistics-and-leaderboards)
+
 This tutorial provides a complete walkthrough of how to configure and manage statistics with versioning - which enables *resetting* of statistics - and by extension, leaderboards.
 
 We'll focus on how to use the Admin API methods, with additional info on how to use the client and Server API methods to query the data - both for the current version as well as old ones.

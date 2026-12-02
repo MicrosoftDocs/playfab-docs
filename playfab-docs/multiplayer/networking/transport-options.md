@@ -10,6 +10,13 @@ ms.date: 04/13/2020
 
 # Configuring transport behavior
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/networking/transport-options)
+
 PlayFab Party's networking capabilities expand on the User Datagram Protocol (UDP) features of the native platform to provide datagram transport facilities that are ideal for real-time multiplayer games.
 
 While Transmission Control Protocol (TCP) provides reliable streams, and UDP provides unreliable datagrams, you can configure Party’s networking behavior on a per-datagram basis. When you use [PartyLocalEndpoint::SendMessage](reference/classes/PartyLocalEndpoint/methods/partylocalendpoint_sendmessage.md) to transmit a datagram from a local Party endpoint to a remote endpoint, specify [PartySendMessageOptions](reference/enums/partysendmessageoptions.md) to fine-tune the desired transport behavior. 

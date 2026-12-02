@@ -12,6 +12,13 @@ keywords: playfab, multiplayer, networking
 
 # PlayFab Party API Usage Guides
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/)
+
 There are two main ways Party can help you: full chat + data transport and as chat sidecar. The following are walk-throughs of code for common scenarios for each usage.
 
 * Leveraging PlayFab Party for data transport and chat

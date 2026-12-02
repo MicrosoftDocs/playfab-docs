@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Displaying queue statistics in your title
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/matchmaking/display-statistics)
+
 Titles may sometimes wish to show how active their queues are, in an effort to set user expectations for wait times. They may retrieve these statistics and display them directly to the user, or perhaps retrieve these statistics from a server to display or collect approximated telemetry as they wish. This tutorial shows the steps for retrieving these statistics from matchmaking.
 
 ## Configure your queue

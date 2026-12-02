@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Matchmaking REST API quickstart 
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/matchmaking/quickstart)
+
 > [!NOTE]
 > We highly recommend you consider using the Multiplayer SDKs as it includes real-time message support that reduces the need for polling. This will improve the matchmaking experience and reduce delays. [Quickstart - Client SDK](quickstart-client-sdk.md)
 

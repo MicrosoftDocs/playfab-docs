@@ -10,6 +10,13 @@ ms.date: 09/25/2019
 
 # PlayFab Party Xbox Live Helper Libary Typedefs
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/networking/xblreference/xbltypedefs)
+
 The Party Xbox Live Helper Library uses several typedefs for convenient declarations of arrays of core types. Additional [typedefs](../reference/typedefs.md) provided by PlayFab Party are used within the PlayFab Party Xbox Live Helper Library.
 
 

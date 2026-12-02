@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Create your first server
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/servers/create-your-first-server)
+
 This topic describes how you can use our samples to create your first game server using PlayFab Multiplayer Servers. We recommend using the wrapper sample to help you create your first server.
 
 In order to use and view the servers, you need to enable the Servers feature from Game Manager. For instructions, see [Enable the PlayFab Server feature](enable-playfab-multiplayer-servers.md).

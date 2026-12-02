@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Request access for secured SDKs and samples
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/sdks/request-access-for-sdks-samples)
+
 This article describes how to access SDKs and samples for **Nintendo Switch**, **Nintendo Switch 2**, **PlayStation&#174; 4**, **PlayStation&#174; 5**, and **Xbox (GDK)**.
 
 To adhere to platform policies, Microsoft needs to verify that you're a registered developer before granting access. For example, you need to be a registered Switch developer to get access to Party SDKs and samples for Switch.

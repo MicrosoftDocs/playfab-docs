@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Tutorial: Connecting Kusto C# SDK to Insights
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/legacy/connectivity/connecting-kusto-csharp-to-insights)
+
 This guide helps you get started using the Kusto C# SDK along with Insights. After connecting, you can query your Insights from Azure functions. To learn more about other tools you can connect Insights with, see [Connecting external tools to Insights](index.md).
 
 > [!NOTE]

@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Currencies (Legacy Economy)
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/economy-monetization/economy/tutorials/currencies)
+
 [!INCLUDE [notice](../../../includes/_economy-deprecation.md)]
 
 This tutorial describes the function of the **Currency** tab in the **Economy** section in **Game Manager**. Use this tab to configure virtual currencies to use in your game.

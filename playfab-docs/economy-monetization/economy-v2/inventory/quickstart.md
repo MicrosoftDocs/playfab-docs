@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Quickstart: Add your first item to a player's inventory
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/economy-monetization/economy-v2/inventory/quickstart)
+
 [!INCLUDE [notice](../../../includes/_economy-release.md)]
 
 Get familiarized with Player Inventories by using the PlayFab Beta SDK to purchase an item and check that it was added to your player's inventory. After getting an entity token to interact with your title via the APIs, you search for an item in your catalog, purchase the item, and then get the player's inventory to find the purchased item.

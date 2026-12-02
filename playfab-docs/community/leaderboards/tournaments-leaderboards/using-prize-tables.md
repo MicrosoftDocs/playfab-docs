@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Using prize tables
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/community/leaderboards/tournaments-leaderboards/using-prize-tables)
+
 This tutorial walks you through how to create a prize table that triggers a set of actions on a group of players within a range of ranks, in a [Resettable Leaderboard](using-resettable-statistics-and-leaderboards.md).
 
 In particular, this is a way to trigger emails, send push notifications, grant [Inventory Items](../../../player-progression/player-data/player-inventory.md) and [Virtual Currency](../../../economy-monetization/economy/tutorials/currencies.md), or execute a [CloudScript](../../../live-service-management/service-gateway/automation/cloudscript/writing-custom-cloudscript.md) function at the reset of a leaderboard.

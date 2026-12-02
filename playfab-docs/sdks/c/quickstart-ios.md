@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Quickstart: iOS
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/sdks/c/quickstart-ios)
+
 Get started with the PlayFab Services SDK for iOS. Follow these steps to include the libraries in your project and try out the sample code for basic PlayFab functionality.
 
 This quickstart helps you make your first PlayFab API call using the iOS SDK. Before continuing, make sure you've completed the steps in [Quickstart: Game Manager](../../live-service-management/gamemanager/quickstart.md), which ensure you have a PlayFab account and are familiar with the PlayFab Game Manager.

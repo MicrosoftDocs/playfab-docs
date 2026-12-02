@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Crafting Game: Context
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/economy-monetization/economy-v2/tutorials/craftingGame/game-context)
+
 The purpose of this section is to go over the steps to create a "Crafting Game" using some of Economy V2's functions such as inventories, stores, bundles, and more!
 
 > [!NOTE]

@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # PlayFab user roles
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/identity/dev-identity/permissions/playfab-user-roles)
+
 Roles are how you manage user permissions and navigation in PlayFab's Game Manager. A studio is the administrative grouping in which roles and users are managed, while role assignments generally control access to individual titles. A role is a named collection of permissions that you assign to the people in your studio on a per-title basis. Define a role once, assign it to as many users as you like, and update everyone's access at once by editing the role. For more information about these scopes, see [PlayFab concepts](../../../get-started/concepts.md#studios-namespaces-and-titles).
 
 This article covers the three things you'll do most: creating a role, configuring its permissions, and assigning it to users.
