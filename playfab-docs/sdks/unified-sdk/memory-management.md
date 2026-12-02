@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Memory management in the PlayFab Unified SDK
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/sdks/unified-sdk/memory-management)
+
 This guide explains how memory is managed in the PlayFab Unified SDK, including customization options and best practices to avoid memory leaks and ensure safe handling of asynchronous operations.
 
 ## Overview

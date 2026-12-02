@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Trends overview
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/learn-data/trends/trends-overview)
+
 The Trends feature is a collection of graphical representations of game analytics key performance analytics (KPIs) metrics that acts as your gateway to valuable insights and strategic decision-making. 
 
 Navigate to the Dashboard section of the Analyze Tab in Game Manager to view industry–standard metrics about your game. 

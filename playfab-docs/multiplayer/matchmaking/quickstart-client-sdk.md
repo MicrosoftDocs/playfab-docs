@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Matchmaking SDK quickstart
  
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/matchmaking/quickstart-client-sdk)
+
 This quickstart guide walks you through the entire process for adding matchmaking to your game using the PlayFab Multiplayer SDK.
 
 This tutorial illustrates how to submit a ticket to a specific queue in order to find a game. A queue likely maps to a game mode or multiple game modes (ex.: a capture the flag mode and a king of the hill mode in the same queue).

@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Using PlayFab Multiplayer Servers to host multiplayer games
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/servers/using-playfab-servers-to-host-games)
+
 This topic explains how to use PlayFab Multiplayer Servers to host multiplayer game sessions&mdash;from creating game servers that are ready to connect players for a game session to scaling them dynamically to meet demands.
 
 Using our service, you configure VMs to be automatically spun up globally as game servers according to your budget and demand. In order to do so, you do not explicitly create VMs but define parameters that determines how they get created on your behalf. This process is called deploying or creating a build.

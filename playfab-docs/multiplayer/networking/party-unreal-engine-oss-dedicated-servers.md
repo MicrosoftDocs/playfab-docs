@@ -11,6 +11,13 @@ keywords: playfab, multiplayer, networking, unreal, unreal engine, unreal engine
 
 # Quickstart Guide: Dedicated Server Setup with the PlayFab Online Subsystem
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/networking/party-unreal-engine-oss-dedicated-servers)
+
 This guide is to help you prepare your PlayFab Online Subsystem (OSS) integrated game, and validate it in dedicated server scenarios. This guide focuses on validation with locally hosted dedicated servers.
 
 PlayFab OSS defaults to using PlayFab Party Sockets for communication in player-hosted scenarios. However, in server-hosted scenarios, PlayFab Party Sockets will fail to connect, and the game will need to explicitly call `ISocketSubsystem::Get(PLATFORM_SOCKETSUBSYSTEM)` in order to communicate to the server.

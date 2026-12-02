@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Billing for PlayFab Experiments
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/live-service-management/game-configuration/experiments/pricing)
+
 This document describes how Experiments are metered and billed. In PlayFab's free Development Mode, titles can use Experiments without a fee as long the aggregate number of player accounts is less than 1000 (attempts to create additional player accounts will fail). For Live titles (on the pay-as-you-go model – Standard, Premium, or Enterprise), Experiments is billed under the [Insights credit system](../../../pricing/Meters/meters.md#insights) with no consumption limits. Insights credits are a virtual currency that allows all Insights services to be billed through a common value. The Experiments service operation has no association with the performance characteristics control of Insights service.
 
 The [billing summary page](../../../pricing/billingDetails.md) page provides a daily snapshot of your month-to-date estimate charges with Experiments service’s Insights credit as breakdown. Admin or billing permissions are required to view the Billing Summary page. The comprising factors, which account for the accrued Insights credits based on the consumption of the Experiments service are below. 

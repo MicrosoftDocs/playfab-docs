@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # API feature settings in the PlayFab Game Manager
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/live-service-management/gamemanager/api-feature-settings-in-the-playfab-game-manager)
+
 The API features in the PlayFab Game Manager are a handful of options for managing the behavior of PlayFab APIs for your title. These options give you the tools for managing access, privacy, and other features.
 
 To find the screen for configuring these options:

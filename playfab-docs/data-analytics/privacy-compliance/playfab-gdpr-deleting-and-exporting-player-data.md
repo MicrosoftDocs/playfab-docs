@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # PlayFab GDPR - Deleting and exporting player data
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/privacy-compliance/playfab-gdpr-deleting-and-exporting-player-data)
+
 PlayFab is committed to being General Data Protection Regulation (GDPR) compliant - and as your service provider, ensuring that we provide you with the hooks you need to allow players to view or delete the data stored about them.
 
 While we can’t provide you with legal advice—*and we do encourage you to seek legal counsel to ensure your compliance with the GDPR*—we're here to help you fulfill your obligations under GDPR.

@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Getting a player's Value-to-Date (VTD) (Legacy Economy)
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/economy-monetization/economy/tutorials/getting-a-players-vtd)
+
 [!INCLUDE [notice](../../../includes/_economy-deprecation.md)]
 
 PlayFab tracks the total amount spent by a player in the [player profile model](xref:titleid.playfabapi.com.client.accountmanagement.getplayerprofile#playerprofilemodel), which is retrieved by calling the [GetPlayerProfile](xref:titleid.playfabapi.com.client.accountmanagement.getplayerprofile) API.

@@ -11,6 +11,13 @@ keywords: playfab, multiplayer, networking, unity, middleware
 
 # Quickstart: PlayFab Party Unity Plugin
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/networking/party-unity-plugin-quickstart)
+
 This quickstart helps you install the Party SDK for Unity and make your first API calls to join players together in a Party Network. Before continuing, make sure you have completed [Enable Party feature via Game Manager](enable-party.md) from your PlayFab account.
 
 > [!NOTE]

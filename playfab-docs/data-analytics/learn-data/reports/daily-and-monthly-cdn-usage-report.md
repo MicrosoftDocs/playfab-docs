@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Daily and Monthly CDN Usage report
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/learn-data/reports/daily-and-monthly-cdn-usage-report)
+
 ## Daily Content Usage report
 
 The CDN Usage report contains two graphs displaying content usage over a 24 hour period:

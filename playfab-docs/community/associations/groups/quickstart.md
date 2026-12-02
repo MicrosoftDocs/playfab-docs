@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Entity groups
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/community/associations/groups/quickstart)
+
 Let's say that you need guilds, clans, corporations, companies, tribes - or whatever your game calls them - PlayFab can support your need for durable player grouping using the [Entity Programming Model](../../../live-service-management/game-configuration/entities/index.md). 
 
 The group entity can be used to store collections of other entities, including players or characters, which can be used to serve many purposes within your game. 

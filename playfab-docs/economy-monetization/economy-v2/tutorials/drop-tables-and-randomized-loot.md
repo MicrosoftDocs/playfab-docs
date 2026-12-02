@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Drop tables and randomized loot
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/economy-monetization/economy-v2/tutorials/drop-tables-and-randomized-loot)
+
 [!INCLUDE [notice](../../../includes/_economy-release.md)]
 
 Economy v1 (Legacy) had a built-in [Drop Tables](../../economy/tutorials/drop-tables.md) feature that let you define weighted random item distributions directly in Game Manager. Economy v2 doesn't include drop tables as a native feature, but you can implement the same behavior—and with more flexibility—using [Azure Functions](/azure/azure-functions/functions-overview) combined with the [ExecuteInventoryOperations](/rest/api/playfab/economy/inventory/execute-inventory-operations) API.

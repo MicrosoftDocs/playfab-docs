@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Deploy builds using PowerShell/API
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/servers/deploy-using-powershell-api)
+
 This article provides an overview on how to deploy/create builds for VMs using Windows OS in PowerShell on a Windows 10 development device.
 
 When deploying a build using PowerShell/API, you're likely to be using a combination of using Game Manager and the APIs. Hence, the PowerShell/API commands are listed by functionality below.

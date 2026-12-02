@@ -10,6 +10,13 @@ ms.date: 01/30/2024
 
 # PartyRegionUpdateMode  
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/networking/reference/enums/partyregionupdatemode)
+
 Configuration modes representing how the Party library performs automatic region discovery and connection quality measurement as part of the [PartyRegionUpdateConfiguration](../structs/partyregionupdateconfiguration.md) structure.    
 
 ## Syntax  

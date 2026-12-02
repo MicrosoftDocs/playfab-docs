@@ -11,6 +11,13 @@ ms.localizationpriority: medium
 ---
 # Configuring your Azure Storage Data Connection
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/export-data/data-connection-azure-blob)
+
 First, you need an Azure subscription and a storage account.
 
 For existing PlayFab and Azure customers, you can create a storage container on the [Azure portal](https://ms.portal.azure.com/#allservices) and get started with Data Connections on [PlayFab](https://developer.playfab.com/en-US/sign-up).

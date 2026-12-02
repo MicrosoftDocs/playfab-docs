@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # LocalMultiplayerAgent overview
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/servers/LocalMultiplayerAgent/local-multiplayer-agent-overview)
+
 LocalMultiplayerAgent(LMA) is a helper agent to facilitate faster development iterations by testing or running your game server on your local machine. Without any cloud connection, LMA can provide mock responses to the Game server SDK(GSDK) and test your game servers as it's running on PlayFab Multiplayer Servers(MPS). 
 
 Here are some examples you can do with LocalMultiplayerAgent:

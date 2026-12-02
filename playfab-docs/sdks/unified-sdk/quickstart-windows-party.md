@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Quickstart (Windows) - Party and Multiplayer
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/sdks/unified-sdk/quickstart-windows-party)
+
 This guide shows you how to integrate PlayFab Party for voice, chat, and data networking, along with PlayFab Multiplayer for lobby and matchmaking services using the unified SDK.
 
 ## Prerequisites

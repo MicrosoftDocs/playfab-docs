@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # PlayFab Services SDK
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/sdks/playfab-sdk-intro)
+
 The PlayFab Services SDKs are organized by language, platform, and game engine to help you find the right SDK for your project.
 
 PlayFab Services SDKs enable you to implement all of the PlayFab features not explicitly called out in one of our other SDKs, including LiveOps, economy, and data analytics.

@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Title Data
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/live-service-management/game-configuration/titledata/index)
+
 Title Data is global key/value configuration storage scoped to your `title` and `namespace` entities. Use it to manage game settings remotely without deploying a new build.
 
 Title Data is one of several storage features in PlayFab, each scoped to a different entity type. For a comparison, see [Entity Objects](../entities/entity-objects.md#related-features).

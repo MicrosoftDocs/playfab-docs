@@ -9,6 +9,14 @@ ms.date: 07/24/2026
 ---
 
 # PlayFab Party Error Codes
+
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/networking/reference/partyerrors)
+
 The following error codes are used by the PlayFab Party APIs:
 
 ## Common errors

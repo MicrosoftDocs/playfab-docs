@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Create VMs
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/servers/deploying-playfab-multiplayer-server-builds)
+
 This article outlines the process to start deploying virtual machines (VMs) for your game servers.
 
 Using our service, you configure VMs to be automatically spun up globally as game servers according to your budget and demand. In order to do so, you don't explicitly create VMs but define parameters that determine how they get created on your behalf. This process is called deploying or creating a build for the VMs. 

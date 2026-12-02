@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Create and deploy Linux Builds
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/servers/deploying-linux-based-builds)
+
 This article contains details on how to create Linux Builds on PlayFab Multiplayer Servers, both using containers and using processes.
 
 ## Create and deploy Linux container images

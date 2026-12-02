@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Marketplace Redemption Error Handling
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/economy-monetization/economy-v2/marketplace/marketplace-error-handling)
+
 When working with marketplace redemption APIs, it's crucial to have robust error handling. This article explores best practices for handling errors, from understanding common error codes to implementing graceful error recovery strategies.
 
 Errors are returned using the standard [PlayFab Error Wrapper](/rest/api/playfab/economy/inventory/redeem-apple-app-store-inventory-items#apierrorwrapper)

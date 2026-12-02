@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Connecting external tools to Insights
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/legacy/connectivity/index)
+
 PlayFab Insights offers an unprecedented look into your game's data and the trends created by your users. Part of Insights' power is the flexibility to be paired with many other data and analytics tools. This section contains tutorials that show you how to connect Insights to other tools.
 
 Currently, you can connect the following external tools to Insights: 

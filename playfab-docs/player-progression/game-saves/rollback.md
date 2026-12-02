@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Game Saves rollback
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/player-progression/game-saves/rollback)
+
 Rollback lets you restore a player's game save to an earlier state. Use it when a player's save becomes corrupted, when a title update introduces a bug that damages save data, or when a player wants to reverse a conflict resolution decision.
 
 ## How rollback works

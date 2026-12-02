@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Leaderboards with PlayStream and Telemetry 
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/community/leaderboards/leaderboards-with-playstream-and-telemetry)
+
 With Leaderboards integration to [PlayStream](../../data-analytics/ingest-data/playstream-overview.md), you can easily leverage the real-time event ingestion and processing pipeline to build custom player experiences that are triggered when a Leaderboard version changes. With [PlayStream Actions and Rules](../../data-analytics/acting-data/action-rules-quickstart.md), you can trigger custom [CloudScripts](../../live-service-management/service-gateway/automation/cloudscript/index.md) or [Azure Functions](../../live-service-management/service-gateway/automation/cloudscript-af/index.md) to drive engagement and retention features like [granting rewards](../../economy-monetization/economy-v2/inventory/index.md) to top players, sending personalized notifications to players, or performing score validation to check for cheaters. PlayStream Events will also be archived in Data Explorer for data analytics and warehousing.
 
 And if you want just the data analytics and warehousing without the real-time event actions, Leaderboards has an integration with [Telemetry Events](../../data-analytics/ingest-data/telemetry-overview.md) to provide just the analytics features.

@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Webhooks
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/acting-data/webhooks-overview)
+
 > [!NOTE] 
 > We recommend using [Automation Rules](action-rules-quickstart.md) instead of Webhooks, as Automation Rules supports V2 actions and provides the same functionality as Webhooks.
 

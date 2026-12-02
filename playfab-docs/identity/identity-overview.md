@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # What is Identity in PlayFab?
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/identity/identity-overview)
+
 ## Player Identity 
 
 PlayFab enables game creators to manage and integrate player data effectively by associating it with players' identities across various platforms. PlayFab creates a single player identity that allows players to authenticate [multiple authentication methods](player-identity/platform-specific-authentication/index.md) (Google, Facebook, Apple, and more) and link their favorite accounts to PlayFab's player identity. This allows comprehensive tracking of players, regardless of the identity provider they select. Having a single player identity across studios and games allows game developers to build a cohesive experience for players, such as granting players who have completed the first two games of a series a bonus items or avatars in the third installment of a game.  

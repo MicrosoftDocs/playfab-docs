@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Matchmaking scenario and configuration examples
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/matchmaking/config-examples)
+
 ## Overview
 
 The system of queues and rules provides the flexibility to handle a large number of scenarios. Here are examples of some of the more common matchmaking use cases, and their associated queues. You can submit each of these configurations directly by using PlayFab APIs. <!--the [Matchmaking Admin API](xref:titleid.playfabapi.com.multiplayer.matchmakingadmin).--> You can also set these options by using the Game Manager UI.

@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Quickstart: PlayFab Client library for C\#
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/sdks/c-sharp/quickstart)
+
 Get started with the PlayFab Client library for C#. Follow steps to install the package and try out example code for a basic task.
 
 This quickstart helps you make your first PlayFab API call in the using the Client library for C#.

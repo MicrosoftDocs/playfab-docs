@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Build the ThirdPersonMP Example Project
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/servers/server-sdks/unreal-gsdk/building-the-third-person-mp-example-project)
+
 This article describes how to successfully build a PlayFab Multiplayer compatible Unreal project using the Unreal ThirdPersonMP sample as a template project. In this guide you will find all the build configurations needed by later steps to test and verify your Unreal project. There are no special GSDK steps on this page, this only covers a specific set of Unreal build instructions useful for this example.
 
 ## Goals

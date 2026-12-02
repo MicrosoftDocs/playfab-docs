@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Create searchable lobbies
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/lobby/define-search-keywords)
+
 This article explains how to create lobbies that are searchable. 
 
 To make a lobby searchable, its access policy must either be __Public__ or __Friends__. Lobbies with a __Private__ access policy will not be joinable from search queries and must be joined via [invites](lobby-invites.md). It's common to configure this access policy when initially creating the lobby.

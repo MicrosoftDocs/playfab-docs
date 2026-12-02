@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # How to modify read-only or internal player data from CloudScript
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/player-progression/player-data/how-to-modify-read-only-internal-player-data)
+
 Player data is accessible from CloudScript if you require it for your title.
 
 For more information about using CloudScript, see [CloudScript quickstart](../../live-service-management/service-gateway/automation/cloudscript/quickstart.md).

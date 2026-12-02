@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # PlayFab consumption: best practices
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/pricing/consumption-best-practices)
+
 With PlayFab's consumption-based pricing model, you only pay for the actual service usage of your titles. But this raises an obvious question: how do you best optimize those titles to save money, while still implementing all the features you need? In this document, we dive into those details, and talk about best practices that will help you to plan ahead.
 
 Before you move your titles from Development Mode to Live, you can review the meter information in the Billing Summary tab of the Game Manager.

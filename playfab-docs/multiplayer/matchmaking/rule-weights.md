@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Understanding rule weight in matchmaking
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/matchmaking/rule-weights)
+
 ## Overview
 
 When you configure a matchmaking queue, you can assign each rule a **Weight** value. Weight is a numeric multiplier that controls how much influence a particular rule has when the matchmaking system ranks and sorts eligible tickets. It doesn't change whether a ticket passes or fails a rule—it only affects **how important that rule is relative to others** when determining which tickets are the best candidates for a match.

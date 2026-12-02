@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Reports
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/learn-data/reports/overview)
+
 We know the hard work doesn’t end at launch – that’s just the beginning. To maximize a game’s potential to connect with players, to keep them engaged, and earn revenue, you need to a reporting solution to monitor your progress.  
 
 PlayFab Reports are designed for easy access to the critical metrics of your game at a glance. This set of pre-generated reports is available in the **Analytics** section of Game Manager.

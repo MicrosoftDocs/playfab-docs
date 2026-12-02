@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Xbox Requirements
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/networking/xbox-requirements)
+
 If your game is targeting Xbox consoles, it must adhere to a set of requirements to ensure consistent functionality and behavior when interacting with Xbox Live. This set of requirements is listed in the [Xbox Requirements](https://aka.ms/xrs) (XRs for short). XRs interact and overlap with [the policies](/gaming/gdk/_content/gc/live/get-started/live-xbl-overview) that are required to make use of Xbox Live in your game on PC and other platforms. Here we describe best practices for PlayFab Party that will help you comply with these requirements.
 
 For quick reference, refer to the following table which matches PlayFab Party scenarios to the XRs they address:

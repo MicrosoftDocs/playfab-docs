@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # PlayStream events
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/ingest-data/playstream-events)
+
 To ingest data with PlayStream, you can utilize four different APIs: [WriteEvents](/rest/api/playfab/events/play-stream-events/write-events), [WritePlayerEvent](/rest/api/playfab/server/analytics/write-player-event), [WriteCharacterEvent](/rest/api/playfab/server/analytics/write-character-event), and [WriteTitleEvent](/rest/api/playfab/server/analytics/write-title-event).
 
 ## PlayFabGenerated Events  vs UserGenerated Events

@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Set up your first virtual currency
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/economy-monetization/economy-v2/tutorials/currencies)
+
 [!INCLUDE [notice](../../../includes/_economy-release.md)]
 
 Get started with PlayFab Economy by using the [PlayFab Services SDK](../../../sdks/playfab-sdk-intro.md) to set up your first virtual currency. After getting an entity token to interact with your title via the APIs, you create and configure a virtual currency.

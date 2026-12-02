@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Diagnosing builds with the server mapview
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/)
+
 For deployed builds, PlayFab offers a mapview to help diagnose server availability issues.
 
 To navigate to it, go to the multiplayer section of Game Manager, then select the **Servers 2.0** page. The map view can be found under the **Region Map** tab.

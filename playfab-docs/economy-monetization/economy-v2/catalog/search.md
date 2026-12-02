@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # SearchItems
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/economy-monetization/economy-v2/catalog/search)
+
 [!INCLUDE [notice](../../../includes/_economy-release.md)]
 
 The `SearchItems` API executes a search against the public Catalog using the provided search parameters and returns a paged list of items.

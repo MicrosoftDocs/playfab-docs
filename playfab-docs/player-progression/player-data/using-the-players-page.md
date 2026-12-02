@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Using the Players page
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/player-progression/player-data/using-the-players-page)
+
 ## Monitoring players
 
 It is possible to inspect the players you have in your title using the **Players** page.

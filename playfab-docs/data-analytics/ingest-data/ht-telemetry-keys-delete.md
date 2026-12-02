@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # How to delete Telemetry Keys in Game Manager
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/ingest-data/ht-telemetry-keys-delete)
+
 > [!WARNING]
 > Deleting a Telemetry Key isn't reversible. Even if you create another key with the same name, the new key will be different from the original one that was deleted.
 

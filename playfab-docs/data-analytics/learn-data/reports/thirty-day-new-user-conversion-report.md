@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Thirty Day New User Conversion report
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/learn-data/reports/thirty-day-new-user-conversion-report)
+
 The Thirty Day New User Conversion report illustrates the percentage of players in a given Cohort who spent money in the game during their first 30 days.
 
 A Cohort of players is formed every day by grouping newly-registered players. Cohort size is indicated by the number of players in a cohort.

@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Integrating with PlayFab Multiplayer Servers
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/matchmaking/multiplayer-servers)
+
 Matchmaking includes an option that can automatically create a game server for the resulting match. The allocated server runs a build, which is configured in the queue's config. On startup, the server is passed in the members of the match as the list of initial players.
 
 A matchmaking queue is tied to a single multiplayer server build or to a build alias. 

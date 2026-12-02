@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Player segments
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/player-progression/player-data/player-segments)
+
 Players can be collected together into a segment, with the idea that all players in the segment meet certain conditions (filters).
 
 Once the segment is defined, you can monitor the total number of players in the segment and run custom actions on those players automatically or manually.

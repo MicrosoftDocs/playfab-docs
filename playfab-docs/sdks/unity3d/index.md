@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Unity3D (C#)
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/sdks/unity3d/index)
+
 ![Unity3d Software](media/unity-logo-main-page-new.png)
 
 Our Unity3d PlayFab SDK provides everything you need to access the PlayFab API including models, methods, an HTTP wrapper for sending and receiving web requests, and JSON serialization.

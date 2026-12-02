@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Event Pipeline tutorial
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/sdks/c/event-pipeline/eventpipeline-tutorial)
+
 This document is a quick step-by-step tutorial on how to use the Event Pipeline feature in the PlayFab Services SDK.
 
 ## Step 1 - Initialize PlayFab Services SDK

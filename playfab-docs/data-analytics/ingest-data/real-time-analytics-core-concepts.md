@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Real-time analytics: core concepts
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/ingest-data/real-time-analytics-core-concepts)
+
 The analytics system gives you precise insights into the activities going on inside of your game.
 
 - How many players did you have today?

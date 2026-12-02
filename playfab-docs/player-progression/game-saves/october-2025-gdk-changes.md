@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Game Saves Implementation with October 2025 GDK
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/player-progression/game-saves/october-2025-gdk-changes)
+
 > [!IMPORTANT]
 > This guide covers implementing PlayFab Game Saves with the October 2025 GDK (version 2510). Whether you're new to Game Saves or migrating from a previous implementation, this document provides the essential requirements and setup instructions, with special attention to Steam Deck support.
 

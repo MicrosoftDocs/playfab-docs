@@ -10,6 +10,13 @@ ms.date: "11/13/2026"
 
 # PartyManager::CreateLocalUserWithEntityType  
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/networking/reference/classes/PartyManager/methods/partymanager_createlocaluserwithentitytype)
+
 > [!NOTE]
 >   `CreateLocalUserWithEntityType` isn't available in the Party library in the PlayFab Unified SDK (v2), including the version in the XBOX Game Development Kit (GDK). In that library, call [PartyManager::CreateLocalUser](partymanager_createlocaluser.md) with a PlayFab Core entity handle. The entity handle identifies the entity type.
 

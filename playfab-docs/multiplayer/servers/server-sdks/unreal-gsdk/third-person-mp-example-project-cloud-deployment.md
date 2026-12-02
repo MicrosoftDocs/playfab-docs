@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Deploy and Run Windows Server in the Cloud
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/servers/server-sdks/unreal-gsdk/third-person-mp-example-project-cloud-deployment)
+
 This guide explains how to deploy your Windows server build to PlayFab Multiplayer Server (MPS) cloud. This is great for testing and rapid iteration of your game server while in development. Many users will use [Linux servers](setting-up-a-linux-dedicated-server-on-playfab.md) for a production release after testing with Windows.
 
 ## Goals

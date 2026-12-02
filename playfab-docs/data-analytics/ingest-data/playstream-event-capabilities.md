@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # PlayStream event capabilities
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/ingest-data/playstream-event-capabilities)
+
 PlayStream provides game developers with a range of features that enable them to analyze data collected from in-game events, gain valuable insights, and enhance player engagement and can also be used for LiveOps. This document provides a detailed review of each of these features.
 
 ## PlayStream features

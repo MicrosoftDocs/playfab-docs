@@ -10,6 +10,13 @@ ms.date: 03/24/2026
 
 # PFLobbyGetRestrictInvitesToLobbyOwner  
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/lobby/playfabmultiplayerreference-cpp/pflobby/functions/pflobbygetrestrictinvitestolobbyowner)
+
 Gets the lobby's current policy for whether only the lobby owner can send invites to join the lobby.  
 
 ## Syntax  

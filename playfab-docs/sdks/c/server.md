@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Accessing PlayFab with a title entity
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/sdks/c/server)
+
 Similar to how you can log in as a player and make PlayFab calls, you can authenticate as a title entity and make PlayFab calls through it as well. Title entities can use certain functions not available to player entities. Many of these functions are prefixed by the word "server", one such example is ServerAddPlayerTag.
 
 Getting a title entity handle has the same initialization steps as logging in as a player. See the "Initialization" section of [Quickstart for Win32](quickstart-win32.md) article for details.

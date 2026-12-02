@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Create a basic leaderboard
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/community/leaderboards/create-basic-leaderboard)
+
 In this tutorial, we show you how to create a basic leaderboard using our new Leaderboard Service. Let's start with an 
 example of an arcade game where the objective is to defeat as many enemies as possible until you're defeated. When that happens,
 you're assigned a score. Now, we want to create a leaderboard to help this game determine who the best player is.

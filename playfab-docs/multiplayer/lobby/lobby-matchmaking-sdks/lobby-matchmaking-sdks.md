@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # PlayFab Lobby and Matchmaking SDKs
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/lobby/lobby-matchmaking-sdks/lobby-matchmaking-sdks)
+
 This article describes all the PlayFab Lobby and Matchmaking SDKs that are currently available.
 
 If you don't find what you need, let us know by writing a post on our [forums](https://community.playfab.com/index.html).

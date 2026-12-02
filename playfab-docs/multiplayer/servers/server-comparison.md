@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Multiplayer servers comparison
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/servers/server-comparison)
+
 PlayFab Multiplayer Servers operate on most generally available Azure virtual machine (VM) sizes and regions. Here are some of the more popular series for game developers providing progressively faster processors. For pricing information, see [Multiplayer servers detailed pricing](https://playfab.com/mps-detailed-pricing/).
 
 ## Recommended VMs

@@ -10,6 +10,13 @@ ms.date: 03/10/2022
 
 # SharedSessionRequest
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/real-time-messages/types/shared-session-request)
+
 > [!NOTE]
 > The REST and SignalR APIs documented here are more complex than the client
 > SDKs. Consider using the

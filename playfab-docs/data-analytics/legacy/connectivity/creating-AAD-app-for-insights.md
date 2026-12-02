@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Tutorial: Create a Microsoft Entra ID Application to use with Insights
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/legacy/connectivity/creating-AAD-app-for-insights)
+
 This tutorial covers creating a Microsoft Entra ID application to use with Insights, which is one of the prerequisites for connecting the following tools with Insights:
 * Azure Data Factory (ADF)
 * Grafana

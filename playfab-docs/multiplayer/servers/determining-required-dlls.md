@@ -11,6 +11,14 @@ ms.localizationpriority: medium
 ---
 
 # Determining required DLLs that need to be included in the asset package
+
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/servers/determining-required-dlls)
+
 This article helps you generate a list of DLLs required to run your Windows game server in PlayFab Multiplayer Servers.
 By default, the managed container image includes many commonly used DLLs. To determine which additional DLLs are needed, compare the list of DLLs for your game server with the list of DLLs included in the manged container image. Any additional DLLs must be included in your asset zip file.
 

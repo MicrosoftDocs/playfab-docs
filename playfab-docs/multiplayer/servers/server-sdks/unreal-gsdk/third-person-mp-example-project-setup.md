@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Example Project Setup
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/servers/server-sdks/unreal-gsdk/third-person-mp-example-project-setup)
+
 This guide covers the construction of an example project that can operate as a game-client and dedicated game-server. This sets up the minimum requirements for an Unreal project, before the GSDK can be integrated.
 
 This guide is an excellent starting point if you're starting from scratch.

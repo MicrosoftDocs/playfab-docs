@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Economy V2 settings
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/economy-monetization/economy-v2/settings)
+
 [!INCLUDE [notice](../../includes/_economy-release.md)]
 
 Economy v2 includes the following configuration that can be updated in Game Manager by selecting **Economy** > **Catalog (V2)** then **⚙️ Settings**.

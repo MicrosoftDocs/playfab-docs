@@ -13,6 +13,13 @@ ms.localizationpriority: medium
 
 # PlayFab Tier Limits
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/)
+
 Below are the limits per PlayFab resource. All tiers share the same limits, though it may be possible in an Enterprise contract for some limits to be made higher. More information on the Enterprise tier is available through the [PlayFab sales team](mailto:playfabsales@microsoft.com).
 
 > [!NOTE]

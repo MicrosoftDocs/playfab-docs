@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Bulk Actions for an entire player segment
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/acting-data/action-rules-bulk-actions-for-an-entire-player-segment)
+
 This tutorial walks you through the steps needed to create a task to perform one or more actions on every player in a segment.
 
 Tasks are a vital part of live operations for any game. They give you a powerful set of tools for engaging with your players.

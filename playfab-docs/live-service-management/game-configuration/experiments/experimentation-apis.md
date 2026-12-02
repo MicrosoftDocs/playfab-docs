@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Experimentation APIs
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/live-service-management/game-configuration/experiments/experimentation-apis)
+
 PlayFab has scalable and integrable [APIs](/rest/api/playfab/experimentation/experimentation) for experimentation. The APIs and associated operation details are as below:  
 
 

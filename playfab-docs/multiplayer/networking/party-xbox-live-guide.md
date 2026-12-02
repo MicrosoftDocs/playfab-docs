@@ -10,6 +10,14 @@ keywords: playfab, multiplayer, networking, XBOX live
 ---
 
 # XBOX Live Helper library overview
+
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/networking/party-xbox-live-guide)
+
 The XBOX Live Helper library for PlayFab Party is designed to help games using PlayFab Party meet [XBOX Live policies](/gaming/gdk/_content/gc/live/get-started/live-xbl-overview) related to communication (XR-015 and XR-045). The XBOX Live Helper library is available on [Nuget.org](https://www.nuget.org/profiles/PlayFab).
 
 ## Compatibility with the PlayFab Party library

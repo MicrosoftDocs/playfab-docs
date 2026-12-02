@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Stores and sales (Legacy Economy)
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/economy-monetization/economy/tutorials/stores-and-sales)
+
 [!INCLUDE [notice](../../../includes/_economy-deprecation.md)]
 
 In PlayFab, **Stores** are built upon [Catalogs](../items/catalogs.md) and [Currencies](../tutorials/currencies.md). Your primary catalog should define all of the items in your game and assign them prices in the currencies that you've created.

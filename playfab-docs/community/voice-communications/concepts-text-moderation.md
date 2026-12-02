@@ -11,6 +11,13 @@ keywords: playfab, multiplayer, networking, text, moderation, filtering
 
 # Using text moderation
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/community/voice-communications/concepts-text-moderation)
+
 PlayFab Party offers a text moderation solution that is integrated with text chat. Text chat can be moderated in real-time to filter out offensive language. This feature is backed by Azure AI Content Safety. For more information, see [Azure AI Content Safety](https://azure.microsoft.com/products/ai-services/ai-content-safety/).
 
 

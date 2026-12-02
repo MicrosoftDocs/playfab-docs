@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Entity Programming Model
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/live-service-management/game-configuration/entities/index)
+
 Entities are the most basic addressable "things" that PlayFab APIs operate on. Each entity has a Type and an Id that together uniquely identify it. Some types of entities are "standard" or "built-in" in that PlayFab knows something about their meaning and/or automatically creates them, for example `namespace`, `title`, `group`, `master_player_account`, and `title_player_account`. Others might have no inherent meaning to PlayFab but have meaning in your game.
 
 Every entity has a profile that contains various resources owned by that entity. For example, objects, files, language settings, policies, and others to come. An entity profile is retrieved directly with the `GetProfile` API, and many other APIs operate on specific resources inside of the profile, such as `SetObjects`.

@@ -10,6 +10,13 @@ ms.date: 11/23/2021
 
 # PlayFabMultiplayer.OnLobbyUpdatedHandler delegate
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/)
+
 Handler for when a lobby was updated.
 
 This state change signifies that the lobby has updated and provides hints as to which values have changed. Multiple updates may be provided by a single call to [`ProcessLobbyStateChanges`](PlayFabMultiplayer/ProcessLobbyStateChanges.md). All state reflected by these updates will become available simultaneously when ProcessLobbyStateChanges() is called, so the updates can be reconciled either individually or as a batch.

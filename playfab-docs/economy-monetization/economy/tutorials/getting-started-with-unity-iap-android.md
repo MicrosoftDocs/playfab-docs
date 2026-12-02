@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Getting started with PlayFab (Legacy Economy), Unity IAP, and Android
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/economy-monetization/economy/tutorials/getting-started-with-unity-iap-android)
+
 [!INCLUDE [notice](../../../includes/_economy-deprecation.md)]
 
 This tutorial shows you how to set up In-App Purchasing (IAP) using PlayFab, the Unity + IAP Service, and the Android Billing API.

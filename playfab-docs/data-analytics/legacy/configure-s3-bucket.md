@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Set up an Amazon S3 bucket for PlayFab event archiving
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/legacy/configure-s3-bucket)
+
 This article describes how to set up an Amazon S3 bucket so that you can archive your PlayFab events to it.
 
 ## Setting up Amazon S3 bucket

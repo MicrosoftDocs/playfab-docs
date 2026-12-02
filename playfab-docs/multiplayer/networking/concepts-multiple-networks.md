@@ -11,6 +11,13 @@ keywords: playfab, multiplayer, networking, multinetwork
 
 # Multiple networks
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/networking/concepts-multiple-networks)
+
 PlayFab Party supports using multiple PlayFab Party networks simultaneously. The following diagram provides an example representation of how different objects might relate to each other in a multi-network scenario.
 
 ![PlayFab Party objects in multiple networks](media/party-objects-in-multiple-networks.png)

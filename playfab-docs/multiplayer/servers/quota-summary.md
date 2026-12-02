@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Managing server capacity
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/servers/quota-summary)
+
 A game servers' ability to scale in response to player demand is dependent on the number of simultaneous virtual machine cores consumed by a multiplayer server game.  If a game server runs out of VM cores, subsequent requests to allocate VMs will fail.  Monitoring server capacity is essential to prevent capacity errors or diagnosing scaling problems due to player demand.  This article describes the Quota Usage page and how to manage your game server for capacity issues.
 
 To access the quota usage page, navigate to the Multiplayer | Servers | Quota menu.   The Quota Usage page surfaces peak core usage both in visualized charts and a tabulated format. The data powering these metrics is sampled every 60 minutes.

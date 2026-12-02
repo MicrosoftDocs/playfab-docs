@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Fraud prevention quickstart
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/economy-monetization/economy-v2/fraud-prevention/quickstart)
+
 [!INCLUDE [notice](../../../includes/_economy-release.md)]
 
 This quickstart will get you running with receipt validation on the Microsoft Store ([Windows 10/11](/windows/uwp/publish/), [Xbox](/gaming/xbox/), [Android](https://blogs.windows.com/windows-insider/2021/10/20/announcing-android-apps-on-windows-11-preview-for-windows-insiders-in-the-beta-channel/)).

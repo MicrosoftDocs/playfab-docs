@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # ETags and concurrency control
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/economy-monetization/economy-v2/tutorials/etags-and-concurrency-control)
+
 [!INCLUDE [notice](../../../includes/_economy-release.md)]
 
 When multiple sources (for example, game servers, Azure Functions, or concurrent player actions) modify a player's inventory simultaneously, writes can conflict and overwrite each other. Economy v2 provides **ETags** for optimistic concurrency control—ensuring a write only succeeds if the inventory didn't change since you last read it.

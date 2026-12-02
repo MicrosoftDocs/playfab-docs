@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Catalog overview
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/economy-monetization/economy-v2/catalog/catalog-overview)
+
 [!INCLUDE [notice](../../../includes/_economy-deprecation.md)]
 
 This overview describes the **Catalog V2** tab in the **Economy** section in **Game Manager**. It describes the Catalog feature in PlayFab Economy V2, and goes over all of the field properties for the various Item Types.

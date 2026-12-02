@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Telemetry Keys
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/ingest-data/telemetry-keys-overview)
+
 Telemetry Keys enables you to use PlayFab's powerful analytics capabilities by ingesting custom telemetry events directly from your game client. You can now use the [WriteTelemetryEvents API](/rest/api/playfab/events/play-stream-events/write-telemetry-events) to simplify your client's authentication to PlayFab when sending telemetry.
 
 A Telemetry Key is a credential that can be used instead of the Entity Token normally required to call [PlayFab Entity APIs](../../features/data/entities/index.md). This means you can utilize PlayFab's telemetry ingestion capabilities even if you don't have a player signed in. What's more, unlike Title Secret keys, Telemetry Keys don't grant access to administrative APIs; they can only be used for sending telemetry. You can safely share Telemetry Keys directly with your game clients.

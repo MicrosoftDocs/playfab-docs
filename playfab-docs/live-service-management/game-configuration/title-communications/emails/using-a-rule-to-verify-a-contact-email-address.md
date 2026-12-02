@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Using a rule to verify a contact email address
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/live-service-management/game-configuration/title-communications/emails/using-a-rule-to-verify-a-contact-email-address)
+
 This tutorial walks you through the steps for creating a rule that sends a verification email when a player changes their contact email address.
 
 ## Requirements

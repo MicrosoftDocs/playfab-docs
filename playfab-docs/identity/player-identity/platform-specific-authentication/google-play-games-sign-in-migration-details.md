@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # LoginWithGooglePlayGamesServices API Migration Procedure
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/identity/player-identity/platform-specific-authentication/google-play-games-sign-in-migration-details)
+
 The migration consists of switching to LoginWithGooglePlayGamesServices since Google is encouraging developers to migrate to this way of authentication. After migrating the players, there will be no dependency on LoginWithGoogleAccount API and developers should be able to upgrade to the latest plugin version.
 
 For more information, see [Google Official Documentation](https://developers.google.com/games/services/android/signin#migrate_to_play_games_services_sign_in_v2).

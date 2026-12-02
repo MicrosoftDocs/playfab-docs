@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Enabling PlayFab Party
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/networking/enable-party)
+
 Enable PlayFab Party for your title so you can use Party networking and communication features in your game.
 
 For more on Game Manager, see the [Game Manager quickstart](../../live-service-management/gamemanager/quickstart.md).

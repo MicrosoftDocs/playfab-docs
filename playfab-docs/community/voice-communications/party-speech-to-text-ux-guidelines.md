@@ -11,6 +11,14 @@ ms.localizationpriority: medium
 ---
 
 # PlayFab Party speech-to-text and text display UX guidelines
+
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/community/voice-communications/party-speech-to-text-ux-guidelines)
+
 The PlayFab Party library gives game creators the power to engage more players through accessible game chat options. It provides a means for voice chat to be transcribed to text and for text input to be converted to synthesized voice. You can implement a custom UI solution for these features in your title. On Xbox and Windows, you can use platform APIs to implement the relevant UI.
 
 This document is part two of a two-part series covering UX solutions for speech-to-text and text-to-speech implementation. [Part one](party-text-to-speech-ux-guidelines.md) focuses on text-to-speech implementation, requirements, and console and PC UI solutions, while this topic focuses on speech-to-text implementation, requirements, and console and PC UI solutions.

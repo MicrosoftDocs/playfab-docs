@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Managing Server Cores Quota
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/servers/quota-changes)
+
 Multiplayer Servers includes a free and limited capacity of simultaneous cores to evaluate the building of multiplayer server games.  Game developers enrolled in paid pricing plans, however, may request additional server cores for their game title(s).  Requesting additional quota increases the maximum number of cores that your multiplayer service has access to if the request is approved.  The **Multiplayer Servers | Quota Summary** page presents a self-serve mechanism in Game Manager for game developers to:
 
 - **Request additional quota**

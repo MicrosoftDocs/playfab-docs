@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Manage Events
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/export-data/event-sampling-overview)
+
 ## Overview
 PlayFab **Manage Events** feature helps you configure the percentage of events data that you want to receive in the title tenant database. 
 By default, all PlayStream and Telemetry (custom) events are stored. However, in some situations, you might want to retrieve only a sample set of events. To achieve that, use Manage Events with Sampling rate. 

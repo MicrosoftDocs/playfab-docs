@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Connect to MPS hosted build
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/servers/server-sdks/unreal-gsdk/connect-to-mps-hosted-build)
+
 This article describes how you can connect clients to PlayFab Multiplayer Servers (MPS) hosted servers using a utility tool. This tool is used during development to bypass typical steps to provision and activate servers. Earlier steps in this example sequence covered adding the Unreal GSDK to a standard ThirdPersonMP tutorial project. In doing so, we set up the server connection side, but we ignored a proper client connection sequence. PlayFab requires servers to be provisioned and activated before clients can connect to them. We won't cover that process here, but more details are available in the [MPS Documentation](../../connecting-clients-to-game-servers.md). Instead, for this example, we'll bypass those complicated steps and instead use a manual utility to rapidly test connections between the client and server.
 
 ## Prerequisites

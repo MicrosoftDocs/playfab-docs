@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Containers with fixed contents in Economy v2
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/economy-monetization/economy-v2/tutorials/containers-with-fixed-contents)
+
 [!INCLUDE [notice](../../../includes/_economy-release.md)]
 
 Economy v1 (Legacy) had a built-in **Containers** feature—special catalog items that, when opened, granted their contents to the player's inventory. Economy v2 doesn't include containers as a native item type, but you can achieve the same behavior for **fixed-contents containers** (containers that always grant the same items) by using a combination of virtual currency and bundles.

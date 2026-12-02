@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Daily Abuse Reports History Report
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/learn-data/reports/daily-abuse-reports-history-report)
+
 The Daily Abuse Reports history report contains a CSV document with all of the player reports that happened during the specified day.
 
 In the example shown below, a player with ID of  **6079A16A9E4FB67** is reporting a player with ID of **94A248B3B9E628F2** for the reason **Test Report** on 5/14/2017.

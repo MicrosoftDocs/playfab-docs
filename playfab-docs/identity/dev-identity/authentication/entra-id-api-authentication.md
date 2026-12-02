@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Microsoft Entra ID authentication for PlayFab APIs
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/identity/dev-identity/authentication/entra-id-api-authentication)
+
 PlayFab supports Microsoft Entra ID (formerly Azure Active Directory) authentication for calling Admin, Server and entity APIs. With Entra ID authentication, you sign in with your Microsoft identity and use a delegated access token instead of a developer secret key. Your application handles the sign-in experience using standard OAuth 2.0 public client flows such as authorization code with PKCE, device code, or implicit grant.
 
 > [!NOTE]

@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Accessing PlayFab Technical Support
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/pricing/support)
+
 PlayFab offers a range of support options designed to meet the needs of developers across various stages of development and account tiers. Whether you're just getting started or actively managing a live title, you can access support through public documentation, community discord, or direct technical assistance. 
 Support availability is based on your account plan, with higher tiers offering expanded access and faster response times. Customers can upgrade their plans to unlock additional support features.
 

@@ -11,6 +11,13 @@ ms.localizationpriority: medium
 ---
 # Tutorial: Debugging CloudScript using Azure Functions with Visual Studio Code  
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/live-service-management/service-gateway/automation/cloudscript-af/debugging-with-CloudScript-AF-VSCode)
+
 If you're using Visual Studio Code, you can use the Azure Functions extension to list your Azure Functions applications and there's a Start Streaming Logs option:
 
  ![Step 1 of debugging CloudScript Using Azure Functions with Visual Studio Code](media/CloudScript-AF-VSCode-Debug-01.png)

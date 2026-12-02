@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Thirty Day Retention report
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/learn-data/reports/thirty-day-retention-report)
+
 The Thirty day Retention report table illustrates how many of your players came back to the game within a 30-day period.
 
 A new Cohort of players is formed every day, based on all the players (new and returning), who have logged in to your game on a given day (**Day 0**).

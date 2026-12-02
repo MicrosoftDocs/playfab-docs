@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Set up Sign In with Apple for PlayFab
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/identity/player-identity/platform-specific-authentication/apple-open-id/overview)
+
 This guide covers the series of steps needed to set up your PlayFab applications to take advantage of Sign in with Apple.
 
 ## Set up your Application Identifier

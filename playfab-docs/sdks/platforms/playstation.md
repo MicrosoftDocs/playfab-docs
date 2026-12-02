@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # PlayFab Services SDKs for PlayStation&#174;4 and PlayStation&#174;5 
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/sdks/platforms/playstation)
+
 The following SDKs are available for game client development on PS4&trade; and PS5&trade;. The right SDK depends mostly on your choice of game engine.
 
 | PlayFab SDK    | Description | Learn More |

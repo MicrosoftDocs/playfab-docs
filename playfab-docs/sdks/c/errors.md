@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Handling PlayFab Errors
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/sdks/c/errors)
+
 There are several different points where an asynchronous API call in the PlayFab Services SDK call can fail. Handling these errors differs depending on how and when the operation fails.
 
 Like most asynchronous calls in the GDK, PlayFab APIs follow the same general calling pattern:

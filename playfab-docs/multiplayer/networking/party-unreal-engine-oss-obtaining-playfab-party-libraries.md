@@ -11,6 +11,13 @@ keywords: playfab, multiplayer, networking, unreal, unreal engine, unreal engine
 
 # Obtaining PlayFab Party and Multiplayer libraries
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/multiplayer/networking/party-unreal-engine-oss-obtaining-playfab-party-libraries)
+
 The use of this subsystem requires PlayFab Party and Multiplayer headers, libraries, and DLLs. Explore the options available to you based on your selected platform.
 
 ## Using the GDK

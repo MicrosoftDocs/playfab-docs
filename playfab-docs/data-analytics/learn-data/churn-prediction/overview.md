@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Churn Prediction
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/learn-data/churn-prediction/overview)
+
 Identifying churn is a key metric to reduce player attrition and increase engagement. Churn has a direct impact on revenue because players leave or stop playing a game at a certain point after playing. To provide the ability to identify and mitigate churn, PlayFab is introducing its first Azure Artificial Intelligence (AI) and Machine Learning (ML) based Predictive Service. Directly integrated into Segmentation and with no additional integration required from Titles, Churn Prediction can be easily enabled via Game Manager.
 
 PlayFab will consume different datapoints from Player Profile and PlayStream events and determine from the list of **Eligible Players** who are likely to **Churn** within the next **Churn Window**.

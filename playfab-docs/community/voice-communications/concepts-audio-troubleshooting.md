@@ -11,6 +11,13 @@ keywords: playfab, multiplayer, networking
 
 # Troubleshooting Voice Chat
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/community/voice-communications/concepts-audio-troubleshooting)
+
 If two players are trying to chat together and one or both of them can't hear each other, try these troubleshooting steps.
 
 ## Check the chat indicators

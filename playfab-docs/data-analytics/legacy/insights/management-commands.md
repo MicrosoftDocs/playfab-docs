@@ -12,6 +12,13 @@ ms.localizationpriority: medium
 
 # Insights Management Commands
 
+<!-- xbox-archive-banner -->
+> [!IMPORTANT]
+> **XBOX Docs are now on docs.xbox.com!**
+> This page is kept as an archive and is no longer being updated. Visit our documentation on docs.xbox.com for the latest information and updates.
+>
+> [Visit the latest docs on docs.xbox.com](https://docs.xbox.com/services/playfab/data-analytics/legacy/insights/management-commands)
+
 Insights management commands allow users to express more control over or to gather additional information on their data system. The commands fall into two primary categories:
 1. Management - These commands allow users to view more information about queries, commands, retention, and alter retention
 2. Data Control - These commands allow users to create and drop custom tables, ingest local and cloud data, and purge data from their DB
